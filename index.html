@@ -75,6 +75,28 @@ input#un,input#pw{width:100%;font:inherit;padding:10px;border:2px solid var(--li
 .kv{width:100%;border-radius:12px;background:#000;display:block;margin:0 0 8px}.kst{position:relative}.kcd{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:5rem;font-weight:800;color:#fff;background:rgba(0,0,0,.65);border-radius:12px}.kcam{display:block;width:60%;max-width:260px;margin:0 auto 10px;border-radius:12px;background:#000;transform:scaleX(-1)}.kph{display:block;margin:4px 0 12px}h3{font-size:1rem;margin:16px 0 4px}
 .gs{line-height:2.1;font-size:1.08rem;margin:8px 0}.gi{display:block;font:inherit;line-height:1.4;width:100%;padding:9px 10px;margin:4px 0;border:2px solid var(--line);border-radius:9px;background:var(--bg);color:var(--ink)}.gi:focus-visible{outline:3px solid var(--mark);outline-offset:1px}.gi.bad{border-color:var(--bad);background:var(--badbg)}.gi.good{border-color:var(--good);background:var(--goodbg)}.gb{display:inline-block;min-width:7em;border-bottom:3px solid var(--mark);text-align:center;line-height:1.3;font-weight:700}.gc{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 6px}.gc .opt.on{border-color:var(--ink);box-shadow:0 0 0 2px var(--mark)}.gw{font-weight:800;padding:1px 6px;border-radius:6px}.gw.good{background:var(--goodbg);color:var(--good)}.gw.bad{background:var(--badbg);color:var(--bad)}.gm{margin:4px 0 0}.gk{line-height:2}.gx{color:var(--bad);font-weight:700}.gsp{display:inline-block;border:2px solid var(--line);border-radius:99px;padding:1px 10px;font-size:.85rem;margin:3px 4px 0 0}
 .ezt{font-family:system-ui,"Segoe UI",Tahoma,sans-serif;line-height:1.9;text-align:right}.box.ezt{border-color:var(--mark)}.ezs{display:flex;flex-direction:column;font-family:system-ui,"Segoe UI",Tahoma,sans-serif;text-align:right;line-height:1.8;margin:4px 0 8px}.ezs span:first-child{font-size:1.2rem;font-weight:700}.ezs span:last-child{color:var(--muted)}.eze{font-size:1.4rem;font-weight:800;color:var(--ink)}.ezh{color:var(--ink);border-color:var(--mark)}.ezo{border-top:1px dashed var(--line);padding-top:6px}
+.tch{position:relative;overflow:hidden;display:flex;align-items:center;gap:16px;width:100%;text-align:left;font:inherit;cursor:pointer;background:#12233d;color:#fff;border:0;border-radius:20px;padding:18px;margin:0 0 14px;box-shadow:0 10px 26px rgba(18,35,61,.22)}:root[data-theme="dark"] .tch{background:#1d2f4f}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .tch{background:#1d2f4f}}.tch:focus-visible,.nbell:focus-visible,.nban:focus-visible,.nit:focus-visible,.ntoast:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.tav{position:relative;flex:0 0 72px;width:72px;height:72px;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.55rem;letter-spacing:-.02em;color:#12233d}.tav::before{content:"";position:absolute;inset:0;border-radius:50% 50% 50% 14%;background:linear-gradient(140deg,#ffdc73,#ffc933)}.tav b{position:relative}.tav i{position:absolute;inset:0;border:3px solid #14c7b8;border-radius:50% 50% 50% 14%;opacity:0;animation:tchw 3s ease-out infinite}.tav i+i{border-color:#2a9ff0;animation-delay:1s}.tav i+i+i{border-color:#14c7b8;animation-delay:2s}@keyframes tchw{0%{transform:scale(1);opacity:.85}70%,100%{transform:scale(1.65);opacity:0}}
+.tcx{position:relative;min-width:0;flex:1}.tcy{display:block;color:#ffc933;font-weight:600;font-size:.98rem}.tcn{display:block;font-size:clamp(1.45rem,6.6vw,2.1rem);line-height:1.12;font-weight:800;letter-spacing:-.02em}.tcn>span{display:inline-block;white-space:nowrap}.tcl{display:inline-block;animation:tchl .6s calc(.25s + var(--i)*.055s) cubic-bezier(.3,1.6,.5,1) both,tchh 5s calc(2s + var(--i)*.07s) ease-in-out infinite}@keyframes tchl{0%{opacity:0;transform:translateY(90%) rotate(-14deg) scale(.5)}60%{opacity:1}100%{opacity:1;transform:none}}@keyframes tchh{0%,14%,100%{color:#fff;translate:0 0}7%{color:#5fe3d6;translate:0 -5px}}
+.tcu{display:block;height:5px;width:min(100%,210px);border-radius:9px;background:linear-gradient(90deg,#ffc933,#14c7b8);margin:7px 0 8px;transform-origin:left;animation:tchu .7s 1.1s cubic-bezier(.2,.8,.2,1) both}@keyframes tchu{from{transform:scaleX(0)}}.tcd{display:block;color:#c9d6ea;font-size:.95rem;line-height:1.4;animation:tchf .6s 1.4s ease-out both}@keyframes tchf{from{opacity:0;transform:translateY(6px)}}.tch.still .tcl{animation:tchh 5s calc(1s + var(--i)*.07s) ease-in-out infinite}.tch.still .tcu,.tch.still .tcd{animation:none}
+.tmi{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50% 50% 50% 14%;background:#ffc933;color:#12233d;font-size:.85rem;font-weight:800;margin-right:8px;vertical-align:middle}
+#tcom{display:flex;align-items:center}#tcom .tmi{flex:none}#tcom .ndot{margin-left:0}#tcom>span:last-child{display:flex;flex-wrap:wrap;gap:2px 8px;align-items:center}.nbell{position:fixed;z-index:40;top:calc(12px + env(safe-area-inset-top,0px));right:max(14px,calc(50vw - 322px));width:48px;height:48px;border-radius:50%;border:2px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0;box-shadow:0 4px 14px rgba(18,35,61,.14)}.nbell svg{width:24px;height:24px;transform-origin:50% 10%}.nbell.on{border-color:var(--mark)}.nbell.on svg{animation:nring 4s ease-in-out infinite}@keyframes nring{0%,24%,100%{transform:none}4%,12%{transform:rotate(16deg)}8%,16%{transform:rotate(-14deg)}20%{transform:rotate(6deg)}}.nct{position:absolute;top:-7px;right:-7px;min-width:24px;height:24px;padding:0 6px;border-radius:99px;background:#d6281f;color:#fff;font-size:.82rem;font-weight:800;display:flex;align-items:center;justify-content:center;border:2px solid var(--bg);animation:npop .45s cubic-bezier(.3,1.7,.5,1) both}@keyframes npop{from{transform:scale(0)}}
+.nban{display:flex;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;color:#12233d;background:#ffc933;border:0;border-radius:14px;padding:13px 16px;margin:0 0 12px;cursor:pointer}.nban b{display:block;font-size:1.1rem}.nban em{font-style:normal;font-size:1.6rem}.nban u{margin-left:auto;font-weight:700}
+.ndot{display:inline-block;font-size:.74rem;font-weight:800;color:#fff!important;background:#d6281f;border-radius:99px;padding:2px 10px;margin-left:8px;vertical-align:middle}.card .ndot{font-size:.74rem}.card.nnew{border-color:#d6281f}.tagm{font-size:.72rem;font-weight:700;border-radius:99px;padding:2px 9px;margin-left:6px;background:var(--line);color:var(--ink);vertical-align:middle}
+.npan{position:fixed;inset:0;z-index:60;background:rgba(10,20,40,.55);display:flex;justify-content:center;align-items:flex-start;padding:calc(14px + env(safe-area-inset-top,0px)) 14px 14px}.npb{background:var(--bg);color:var(--ink);border-radius:20px;width:100%;max-width:520px;max-height:calc(100vh - 28px);overflow:auto;padding:16px;animation:npin .28s ease-out both}@keyframes npin{from{opacity:0;transform:translateY(-16px)}}.nph{display:flex;align-items:center;justify-content:space-between;gap:10px}.nph h2{margin:0;font-size:1.35rem}.nph .btn{margin:0}.npb h3{color:var(--muted)}
+.nit{display:flex;gap:12px;width:100%;text-align:left;font:inherit;color:var(--ink);background:var(--surface);border:2px solid var(--line);border-radius:14px;padding:12px 14px;margin:10px 0 0;cursor:pointer}.nit.un{border-color:var(--mark)}.nit em{font-style:normal;font-size:1.5rem;line-height:1.2}.nit>span{min-width:0;flex:1}.nit b{display:block}.nit q{display:block;quotes:none;margin-top:2px;overflow-wrap:anywhere}.nit small{display:block;color:var(--muted);font-size:.85rem;margin-top:3px}.nar{display:block;font-family:system-ui,"Segoe UI",Tahoma,sans-serif;font-size:1.05rem;line-height:1.7;text-align:right}
+.ntoast{position:fixed;z-index:45;left:50%;bottom:calc(18px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);width:min(92vw,440px);display:flex;gap:12px;align-items:center;text-align:left;font:inherit;background:#12233d;color:#fff;border:2px solid #ffc933;border-radius:16px;padding:12px 16px;cursor:pointer;box-shadow:0 12px 34px rgba(0,0,0,.35);animation:ntin .45s cubic-bezier(.2,1.3,.4,1) both}@keyframes ntin{from{opacity:0;transform:translate(-50%,60px)}}.ntoast b{display:block}
+@media (prefers-reduced-motion:reduce){.tch *,.tch.still .tcl,.nbell.on svg,.nct,.npb,.ntoast{animation:none!important}}
+.meh{display:flex;align-items:center;gap:16px;margin:6px 0 14px}.meh h1{margin:0}.meh .btn{margin:6px 6px 0 0;padding:6px 14px;font-size:.95rem}.pho{position:relative;flex:0 0 92px;width:92px;height:92px;border:0;background:none;padding:0;cursor:pointer;border-radius:50%}.pho:focus-visible,.slg .btn:focus-visible{outline:3px solid var(--mark);outline-offset:3px}.pfp{display:flex;align-items:center;justify-content:center;width:100%;height:100%;border-radius:50%;object-fit:cover;background:linear-gradient(140deg,#2a9ff0,#14c7b8);color:#12233d;font-weight:800;font-size:1.9rem;box-shadow:0 0 0 3px var(--surface),0 0 0 6px #14c7b8}.phc{position:absolute;right:-4px;bottom:-4px;width:34px;height:34px;border-radius:50%;background:var(--mark);border:3px solid var(--bg);display:flex;align-items:center;justify-content:center;color:#12233d}.phc svg{width:17px;height:17px}
+.pft{display:inline-block;width:30px;height:30px;border-radius:50%;object-fit:cover;vertical-align:middle;margin-right:7px}.rvg th .pft{display:block;margin:0 0 2px}.rvh .pft{width:52px;height:52px;margin:0}
+.phv{display:block;width:min(100%,280px);aspect-ratio:1;margin:12px auto;border-radius:50%;background:#000;touch-action:none;cursor:grab}.phz{width:100%;margin:6px 0 14px;accent-color:#14c7b8}
+.slg{background:var(--surface);border:2px solid #14c7b8;border-radius:16px;padding:14px 16px;margin:0 0 12px}.slh{display:flex;justify-content:space-between;gap:8px;align-items:baseline;font-weight:700}.slp{font-size:clamp(1.5rem,7vw,2rem);font-weight:800;line-height:1.15;letter-spacing:-.02em;margin:8px 0 2px}.slm{margin:0 0 8px;color:var(--muted)}.sla{font-family:system-ui,"Segoe UI",Tahoma,sans-serif;text-align:right;line-height:1.7}.sla b{font-size:1.3rem;display:block}.sla span{color:var(--muted)}.slx{border-top:1px dashed var(--line);margin:10px 0;padding-top:10px}.slg .btn{margin:6px 6px 0 0}.slg details{margin-top:10px}.slg summary{cursor:pointer;color:var(--muted)}.slo{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}.slo span{font-family:system-ui,"Segoe UI",Tahoma,sans-serif;text-align:right}
+.cbell{right:calc(max(14px,50vw - 322px) + 58px)}.cbell.t{right:max(14px,calc(50vw - 322px))}.cbell.on svg{animation:none}
+.chc{background:var(--surface);border:2px solid var(--line);border-radius:16px;padding:12px 14px 4px;margin:0 0 12px}.cr{display:flex;align-items:center;gap:12px;width:100%;text-align:left;font:inherit;color:var(--ink);background:none;border:0;border-top:1px solid var(--line);padding:10px 2px;cursor:pointer}.cr:first-of-type{border-top:0}.cr>span:nth-child(2){flex:1;min-width:0}.cr b{display:block}.cr small{display:block;color:var(--muted);font-size:.9rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.cr .ndot{margin:0}.cr:focus-visible,.cmb button:focus-visible,.cin button:focus-visible,.cin textarea:focus-visible{outline:3px solid var(--mark);outline-offset:2px}
+.cav{flex:0 0 44px;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;color:#12233d;background:#bfe9e4;overflow:hidden}.cav img{width:100%;height:100%;object-fit:cover;margin:0}.cav.tea{background:#ffc933;border-radius:50% 50% 50% 14%}.cav.cls{background:#12233d;color:#fff}.cav.cls svg{width:24px;height:24px}
+.cpn{position:fixed;left:0;right:0;top:0;height:100%;z-index:58;background:rgba(10,20,40,.55);display:flex;justify-content:center}.cpx{display:flex;flex-direction:column;width:100%;max-width:560px;height:100%;background:var(--bg);color:var(--ink)}.cph{display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top,0px)) 14px 10px;background:var(--surface);border-bottom:2px solid var(--line)}.cph>div{flex:1;min-width:0}.cph h2{margin:0;font-size:1.15rem}.cph small{display:block;color:var(--muted);line-height:1.3}.cph .btn{margin:0;padding:8px 12px}
+.cms{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:14px;display:flex;flex-direction:column;gap:4px}.cms>.cdy{align-self:center;color:var(--muted);font-size:.85rem;margin:10px 0 4px}.cmb{max-width:84%;align-self:flex-start;background:var(--surface);border:1px solid var(--line);border-radius:16px 16px 16px 5px;padding:8px 13px;margin-top:4px}.cmb.me{align-self:flex-end;background:#12233d;color:#fff;border-color:#12233d;border-radius:16px 16px 5px 16px}:root[data-theme="dark"] .cmb.me{background:#24507f}@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .cmb.me{background:#24507f}}.cmb.tea:not(.me){border:2px solid var(--mark)}.cmb>b{display:block;font-size:.88rem}.cmb p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}.cmb small{display:flex;gap:12px;justify-content:flex-end;opacity:.75;font-size:.78rem;margin-top:2px}.cmb small button{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}.cvo{display:flex;align-items:center;gap:10px;background:none;border:0;color:inherit;font:inherit;font-weight:700;padding:4px 0;cursor:pointer;min-height:44px}.cvo i{display:flex;width:40px;height:40px;border-radius:50%;background:#ffc933;color:#12233d;align-items:center;justify-content:center;font-style:normal}
+.cin{display:flex;align-items:flex-end;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom,0px));background:var(--surface);border-top:2px solid var(--line)}.cin textarea{flex:1;min-width:0;margin:0;max-height:120px;resize:none;font-size:16px}.cin .btn{margin:0;padding:10px 14px;flex:none}.cin .rec{background:#d6281f;color:#fff;border-color:#d6281f;flex:1}.cno{margin:0;padding:0 14px 8px;background:var(--surface);color:var(--muted);font-size:.9rem}.cno:empty{display:none}.crl{width:100%;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:.78rem;height:190px;direction:ltr}
 </style>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script>
@@ -82,7 +104,7 @@ input#un,input#pw{width:100%;font:inherit;padding:10px;border:2px solid var(--li
 </head>
 <body>
 <main id="app"><p class="sub">Loading…</p></main>
-<p class="hint" style="text-align:center;font-size:.8rem">Version 51: Week 4, karaoke and more help in Arabic</p>
+<p class="hint" style="text-align:center;font-size:.8rem">Version 55: chat with your teacher and class</p>
 <script>
 var LOGOL=0,LOGOD=0;
 var ARCS=["data:image/png;base64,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","data:image/png;base64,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","data:image/png;base64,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"],ARCP=["left:73.12%;top:20.52%;width:11.25%;height:56.68%", "left:82.29%;top:28.99%;width:8.96%;height:39.74%", "left:91.46%;top:37.79%;width:6.46%;height:21.82%"];
@@ -320,16 +342,16 @@ function wk3Guide(s){if(P[s].d[12].az)return ezGuide(s);var ex=(EX[s]&&EX[s].n)|
  '<li><b>اليوم ٦:</b> اختر مشهداً واحداً من الفيلم ومثّله بالفيديو (حتى ٦٠ ثانية، والهاتف بالعرض). ثم شاهد رسم تقدّمك.</li></ol>'+
  '<p class="hint">نصائح: استخدم سمّاعات الأذن. يُفتح اليوم الجديد في اليوم التالي بعد أن تنهي اليوم السابق. المدرّس يستمع إلى كل شيء ويرسل لك ملاحظاته.</p></details></details>'}
 function showHome(s){
- actKey=null;vBusy=0;view="home";who=s;var p=P[s],c=count(s),T=TD(s),cw=(T>=24&&(isOpen(s,19)||isDone(s,18)))?4:Math.min(3,T/6);
- var h='<button class="link" id="sw">'+(isT?'← Back to instructor dashboard':'Log out')+'</button>'+(isT?'<div class="box" style="border-color:var(--mark)">👀 <b>Student view</b>. This is what '+esc(p.n.split(" ")[0])+' sees. Anything you do here is saved for '+esc(p.n.split(" ")[0])+'.</div>':'')+logo()+'<h1>'+p.n+'</h1><div class="box">'+p.info+'</div>'+stkCard(s)+progCard(s)+remCard()+'<h2>Progress: '+c+' of '+T+' days</h2><div class="bar"><i style="width:'+Math.round(c*100/T)+'%"></i></div>';
- for(var w=1;w<=T/6;w++){var wc=0,nc=0;for(var m=(w-1)*6+1;m<=w*6;m++){if(isDone(s,m))wc++;var cc=cm[s+"_"+m];if(cc&&(cc.text||cc.a))nc++}
+ actKey=null;vBusy=0;view="home";who=s;var NL=nItems(s),p=P[s],c=count(s),T=TD(s),cw=(T>=24&&(isOpen(s,19)||isDone(s,18)))?4:Math.min(3,T/6);
+ var h='<button class="link" id="sw">'+(isT?'← Back to instructor dashboard':'Log out')+'</button>'+(isT?'<div class="box" style="border-color:var(--mark)">👀 <b>Student view</b>. This is what '+esc(p.n.split(" ")[0])+' sees. Anything you do here is saved for '+esc(p.n.split(" ")[0])+'.</div>':'')+logo()+nBanner(NL,s)+tchCard(s)+phoHead(s)+cHome(s)+slCard(s)+'<div class="box">'+p.info+'</div>'+stkCard(s)+progCard(s)+remCard()+'<h2>Progress: '+c+' of '+T+' days</h2><div class="bar"><i style="width:'+Math.round(c*100/T)+'%"></i></div>';
+ for(var w=1;w<=T/6;w++){var wc=0,nc=0;for(var m=(w-1)*6+1;m<=w*6;m++){if(isDone(s,m))wc++;var cc=cm[s+"_"+m];nc+=nOf(NL,m).length?1:0}
   var op0=sOpen[s+"|"+w]!==undefined?sOpen[s+"|"+w]:(w===cw);
-  h+='<details class="wkd" data-w="'+w+'"'+(op0?' open':'')+'><summary><b>Week '+w+'</b>'+(w===cw&&wc<6?' <span class="tagc">current</span>':'')+(wc===6?' <span class="tagd">✓ done</span>':'')+(nc?' <span class="tagn">'+nc+' new comment'+(nc>1?'s':'')+'</span>':'')+' <span class="hint">'+wc+' of 6 days</span></summary><div class="bar"><i style="width:'+Math.round(wc*100/6)+'%"></i></div>'+(w===3?wk3Guide(s):w===4?wk4Guide(s):'')+'<div class="list">';
+  h+='<details class="wkd" data-w="'+w+'"'+(op0?' open':'')+'><summary><b>Week '+w+'</b>'+(w===cw&&wc<6?' <span class="tagc">current</span>':'')+(wc===6?' <span class="tagd">✓ done</span>':'')+(nc?' <span class="ndot">'+nc+' new</span>':'')+' <span class="hint">'+wc+' of 6 days</span></summary><div class="bar"><i style="width:'+Math.round(wc*100/6)+'%"></i></div>'+(w===3?wk3Guide(s):w===4?wk4Guide(s):'')+'<div class="list">';
   for(var n=(w-1)*6+1;n<=w*6;n++){var op=isOpen(s,n),c2=cm[s+"_"+n],st=isDone(s,n)?"Done":(c2&&c2.closed)?"Closed by your teacher":op?"Open now":isDone(s,n-1)?"Opens tomorrow":"Finish the previous day first";
-   h+='<button class="card" data-n="'+n+'"'+(op?'':' disabled')+'><b>Day '+((n-1)%6+1)+': '+tt(p.d[n-1])+'</b><span>'+st+(c2&&(c2.text||c2.a)?'. New teacher comment.':'')+'</span></button>'}
+   var nx=nOf(NL,n);h+='<button class="card'+(nx.length?' nnew':'')+'" data-n="'+n+'"'+(op?'':' disabled')+'><b>Day '+((n-1)%6+1)+': '+tt(p.d[n-1])+(nx.length?'<span class="ndot">NEW</span>':'')+'</b><span>'+st+(nx.length?'. '+esc(nx[0].t)+'.':c2&&(c2.text||c2.a)?'. <span class="tagm">💬 comment</span>':'')+'</span></button>'}
   h+='</div></details>'}
  app.innerHTML=h;
- document.getElementById("sw").onclick=function(){if(isT){stopSay();showTeacher();window.scrollTo(0,0)}else auth.signOut()};remWire(s);
+ document.getElementById("sw").onclick=function(){if(isT){stopSay();showTeacher();window.scrollTo(0,0)}else auth.signOut()};remWire(s);phoWire(s);slWire();cHomeFill();if(document.getElementById("nban"))document.getElementById("nban").onclick=function(){nPanel()};nUpdate();
  app.querySelectorAll("details.wkd").forEach(function(d){d.ontoggle=function(){sOpen[s+"|"+d.dataset.w]=d.open}});
  app.querySelectorAll(".card").forEach(function(el){el.onclick=function(){showDay(s,+el.dataset.n)}});
 }
@@ -463,7 +485,7 @@ function wk4Guide(s){var ty=P[s].d[18].lv==="A1";
  '<p class="hint">نصائح: استخدم سمّاعات الأذن وضع علامة في مربع السمّاعات. اضغط 🐢 Slow إذا كانت الجملة سريعة. استخدم الواي فاي لحفظ الفيديو. يُفتح اليوم الجديد في اليوم التالي بعد أن تنهي اليوم السابق.</p></details></details>'}
 
 function fmt(x){x=Math.round(x||0);return x<60?x+" s":Math.floor(x/60)+" min "+(x%60<10?"0":"")+(x%60)+" s"}
-function showDay(s,n){
+function openDay(s,n){
  if(!Array.isArray(P[s].d[n-1]))return showAct(s,n);
  actKey=s+"_"+n;
  view="day";var p=P[s],d=p.d[n-1],t0={},c=cm[s+"_"+n],LV=["Level 1: Basic","Level 2: Intermediate","Level 3: Advanced"];
@@ -477,7 +499,7 @@ function showDay(s,n){
  '<p class="hint" id="lh"></p><p class="q">'+d[2]+'</p><div class="opts">'+d[3].map(function(o,i){return '<button class="opt" data-i="'+i+'">'+o+'</button>'}).join("")+'</div><div id="lf"></div>'+
  recBox("s",fin6?"2. Speaking: answer questions 1 to 3":"2. Speaking: read the script",fin6?qlist(0,3):hide?'<div class="box hint">Your script is hidden now, so you can speak without it.</div>':'<div class="box script" id="scr">'+words.map(function(w){return '<span class="w">'+esc(w)+'</span>'}).join(" ")+'</div><button class="btn" id="hear">Hear it</button><button class="btn" id="ra">Read along</button><button class="btn" id="hst">Stop</button><label class="lb">Pace <select id="hp"><option value="n">Natural</option><option value="slow">Slower</option></select></label>',fin6&&!st0.ld?"Listen to all the questions first.":"")+
  recBox("f",fin6?"3. Speaking: answer questions 4 to 6":"3. Speaking: no script",fin6?qlist(3,6):'<div class="box">'+d[5]+'<br><span class="hint">Do not read. Say it in your own words.</span></div>',fin6?(!st0.ld?"Listen to all the questions first.":""):(!st0.sd?"Finish the script recording first.":""))+
- '<div id="fin"></div>'+(c&&(c.text||c.a||hasM(c.ev))?'<h2>Comment from your teacher</h2>'+(c.text?'<div class="box">'+esc(c.text)+'</div>':'')+metView(s,n)+(c.a?'<div class="box"><button class="btn pri" id="pcm">Play my teacher’s voice comment</button><audio id="pcma" controls hidden></audio></div>':''):'');
+ '<div id="fin"></div>'+(c&&(c.text||c.a||hasM(c.ev))?tCom(0,nFresh)+(c.text?'<div class="box">'+esc(c.text)+'</div>':'')+metView(s,n)+(c.a?'<div class="box"><button class="btn pri" id="pcm">Play my teacher’s voice comment</button><audio id="pcma" controls hidden></audio></div>':''):'');
  var $=function(i){return document.getElementById(i)},opts=app.querySelectorAll(".opt");
  if($("pcm"))$("pcm").onclick=function(){db.doc("rec/"+s+"_"+n+"c").get().then(function(sn){loadAudio(s,n,sn.data()||{},"c").then(function(u){if(u){$("pcma").src=u;$("pcma").hidden=false;$("pcma").play()}})}).catch(function(){$("pcm").textContent="Could not load the voice comment"})};
  var ws=Array.from(app.querySelectorAll("#scr .w")),hl={tm:null,run:false};
@@ -696,7 +718,7 @@ function showAct(s,n){
  function fin(){$("fin").innerHTML=st.ok?'<div class="box ok">Day complete! '+(dn<6?'Day '+(dn+1)+' opens tomorrow.':'')+'</div>':''}
  var hasC=!!(c&&(c.text||c.a||hasM(c.ev)));
  var h='<button class="link" id="bk">Back to my days</button><h1>Week '+wk+', Day '+dn+': '+esc(d.t)+'</h1>'+((comp||d).az?ezTop((comp||d).az):'');
- var tc=hasC?'<h2>'+(d.k==="ar"?'Your teacher’s English version':'Comment from your teacher')+'</h2>'+(c.text?'<div class="box">'+esc(c.text)+'</div>':'')+metView(s,n)+(c.a?'<div class="box"><button class="btn pri" id="pcm">Play my teacher’s voice comment</button><audio id="pcma" controls hidden></audio></div>':''):'';
+ var tc=hasC?tCom(d.k==="ar",nFresh)+(c.text?'<div class="box">'+esc(c.text)+'</div>':'')+metView(s,n)+(c.a?'<div class="box"><button class="btn pri" id="pcm">Play my teacher’s voice comment</button><audio id="pcma" controls hidden></audio></div>':''):'';
  function rot(q,qi){var m=q[1].map(function(t,i){return[t,i===0]}),r=(n+qi)%m.length;return m.slice(r).concat(m.slice(0,r))}
  if(comp&&comp.au)h+=audTop(comp);else if(comp)h+='<h2>Task 1: Watch the video</h2><p class="hint">Part '+comp.part+' of 5. Watch the whole part and listen carefully.</p><video id="wvv" controls playsinline preload="metadata" src="'+comp.src+'" style="width:100%;border-radius:12px;background:#000"></video><p class="hint" id="wvh"></p><button class="btn pri" id="wvd" disabled>I finished watching</button><h2>Task 2: '+esc(comp.t2h)+'</h2>';
  if(d.k==="wv"){
@@ -843,13 +865,13 @@ function metView(s,n){var e=((cm[s+"_"+n]||{}).ev)||{};if(!hasM(e))return '';ret
 function rvSt(s,n){var c=cm[s+"_"+n]||{},rev=!!(c.text||c.a||hasM(c.ev)),dn=isDone(s,n),x=ds(s,n);return dn?(rev?"ok":"wait"):rev?"ok":Object.keys(x).length?"prog":"none"}
 function rvList(w){var L=[];for(var n=(w-1)*6+1;n<=w*6;n++)for(var s in P)if(TD(s)>=w*6)L.push(s+"_"+n);return L}
 function rvGrid(w){var h='<h2 style="font-size:1.3rem;margin-top:22px">Week '+w+'</h2><div class="rvw"><table class="rvg"><thead><tr><th>Student</th>';for(var d=1;d<=6;d++)h+='<th>Day '+d+'</th>';h+='</tr></thead><tbody>';
- for(var s in P){if(TD(s)<w*6)continue;h+='<tr'+(s==="demo"?' class="dmr"':'')+'><th>'+esc(P[s].n.split(" ")[0])+(s==="demo"?'<small>test account</small>':P[s].lv?'<small>'+esc(P[s].lv)+'</small>':'')+'</th>';
+ for(var s in P){if(TD(s)<w*6)continue;h+='<tr'+(s==="demo"?' class="dmr"':'')+'><th>'+phoTiny(s)+esc(P[s].n.split(" ")[0])+(s==="demo"?'<small>test account</small>':P[s].lv?'<small>'+esc(P[s].lv)+'</small>':'')+'</th>';
   for(var n=(w-1)*6+1;n<=w*6;n++){var st=rvSt(s,n),kd=KND[actKind(s,n)];h+='<td><button class="rc '+st+'" data-op="'+s+'_'+n+'" title="'+esc(kd[1])+'"><span class="ki">'+kd[0]+'</span><span class="sm">'+({ok:"✓",wait:"!",prog:"…",none:"·"})[st]+'</span></button></td>'}
   h+='</tr>'}
  return h+'</tbody></table></div>'}
 function rvFocus(k){var q=k.split("_"),s=q[0],n=+q[1],w=Math.ceil(n/6),kd=KND[actKind(s,n)],st=rvSt(s,n),L=rvList(w),i=L.indexOf(k),wt=L.filter(function(z){var y=z.split("_");return rvSt(y[0],+y[1])==="wait"&&z!==k});
  var nx=L.slice(i+1).concat(L.slice(0,i)).filter(function(z){return wt.indexOf(z)>=0})[0];
- return '<button class="link" id="rvbk">← Back to all activities</button><div class="rvh"><span class="ki">'+kd[0]+'</span><div><b>'+esc(P[s].n)+'</b> · Week '+w+', Day '+((n-1)%6+1)+'<br><span class="hint">'+esc(kd[1])+' · '+({ok:"Feedback given ✓",wait:"Waiting for your feedback",prog:"Started, not finished",none:"Not started yet"})[st]+'</span></div></div>'+
+ return '<button class="link" id="rvbk">← Back to all activities</button><div class="rvh">'+(phoTiny(s)||'<span class="ki">'+kd[0]+'</span>')+'<div><b>'+esc(P[s].n)+'</b> · Week '+w+', Day '+((n-1)%6+1)+'<br><span class="hint">'+esc(kd[1])+' · '+({ok:"Feedback given ✓",wait:"Waiting for your feedback",prog:"Started, not finished",none:"Not started yet"})[st]+'</span></div></div>'+
  '<div class="rvnav"><button class="btn" data-go="'+(L[i-1]||"")+'"'+(i>0?'':' disabled')+'>← Previous</button><button class="btn pri" data-go="'+(nx||"")+'"'+(nx?'':' disabled')+'>Next waiting →</button><button class="btn" data-go="'+(L[i+1]||"")+'"'+(i<L.length-1?'':' disabled')+'>Next →</button></div>'+
  '<p class="hint" style="margin:0 0 6px">Order: Day '+((n-1)%6+1)+' for every student, then the next day.</p>'+dayBox(s,n)}
 function dayBox(s,n){var p=P[s];var dd=p.d[n-1],isA=!Array.isArray(dd),x=ds(s,n),k=s+"_"+n,c=cm[k]||{},tot=(x.tl||0)+(x.ts||0)+(x.tf||0);
@@ -916,7 +938,7 @@ function celebrate(s,n){if(document.getElementById("cele"))return;var k=streak(s
  var cv=document.getElementById("cfc"),W=cv.width=innerWidth,H=cv.height=innerHeight,g=cv.getContext("2d"),cols=["#ffc933","#3b6ff5","#14c7b8","#e8590c","#ae3ec9","#2f9e44"],P2=[];for(var i=0;i<140;i++)P2.push({x:W/2,y:H*.4,vx:(Math.random()-.5)*12,vy:-Math.random()*12-4,r:Math.random()*6+4,c:cols[i%6],a:Math.random()*6});
  var t0=performance.now();(function fr(t){if(!document.getElementById("cfc"))return;var e=(t-t0)/1000;g.clearRect(0,0,W,H);P2.forEach(function(p){p.vy+=.35;p.x+=p.vx;p.y+=p.vy;p.vx*=.99;p.a+=.2;g.save();g.translate(p.x,p.y);g.rotate(p.a);g.fillStyle=p.c;g.globalAlpha=Math.max(0,1-e/3.2);g.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);g.restore()});if(e<3.3)requestAnimationFrame(fr)})(t0)}
 function showTeacher(){
- actKey=null;vBusy=0;try{pushBoard()}catch(e){}view="teacher";if(tWk===null)tWk=latestWk();var h='<button class="link" id="sw">Log out</button>'+logo()+'<h1>Instructor dashboard</h1>';
+ actKey=null;vBusy=0;try{pushBoard()}catch(e){}view="teacher";nUpdate();if(tWk===null)tWk=latestWk();var h='<button class="link" id="sw">Log out</button>'+logo()+'<h1>Instructor dashboard</h1>';
  if(tSel){h+=rvFocus(tSel)}else{h+='<p class="sub">Tap an activity to listen, give stars and send a written or voice comment.</p>'+viewBar();
  var wAll=[];for(var w0=latestWk();w0>=1;w0--)if(!tWk||tWk===w0)wAll.push(w0);var wq=[];wAll.forEach(function(w0){rvList(w0).forEach(function(z){var y=z.split("_");if(y[0]!=="demo"&&rvSt(y[0],+y[1])==="wait")wq.push(z)})});
  h+='<div class="rvbar"><button class="btn" id="dmv">👀 See the student view (Demo Student)</button></div><div class="rvbar"><button class="btn pri" data-go="'+(wq[0]||"")+'"'+(wq.length?'':' disabled')+'>▶ Review waiting activities ('+wq.length+')</button><span class="seg"><button class="btn'+(tMode==="grid"?' pri':'')+'" data-tm="grid">By activity</button><button class="btn'+(tMode==="list"?' pri':'')+'" data-tm="list">All days list</button></span></div>';
@@ -924,7 +946,7 @@ function showTeacher(){
  var WK=[];if(!tSel&&tMode==="list")for(var w=latestWk();w>=1;w--)if(!tWk||tWk===w)WK.push(w);
  WK.forEach(function(w){h+='<h2 style="font-size:1.4rem;margin-top:28px">Week '+w+'</h2>';
   for(var s in P){var p=P[s];if(TD(s)<w*6)continue;var wc=0;for(var m=(w-1)*6+1;m<=w*6;m++)if(isDone(s,m))wc++;
-   h+='<details class="stu" data-tk="'+s+'|'+w+'"'+(tOpen[s+"|"+w]?' open':'')+'><summary><b>'+p.n+'</b>'+(p.lv?' ('+p.lv+')':'')+' <span class="hint">'+wc+' of 6 days</span></summary><div class="bar"><i style="width:'+Math.round(wc*100/6)+'%"></i></div>';
+   h+='<details class="stu" data-tk="'+s+'|'+w+'"'+(tOpen[s+"|"+w]?' open':'')+'><summary>'+phoTiny(s)+'<b>'+p.n+'</b>'+(p.lv?' ('+p.lv+')':'')+' <span class="hint">'+wc+' of 6 days</span></summary><div class="bar"><i style="width:'+Math.round(wc*100/6)+'%"></i></div>';
    for(var n=(w-1)*6+1;n<=w*6;n++)h+=dayBox(s,n);
    h+='<button class="btn" data-rw="'+s+'|'+w+'">Reset '+p.n.split(" ")[0]+'’s Week '+w+'</button></details>'}});
  if(!tSel&&tMode==="list"&&tWk===0)for(var s in P)h+='<button class="btn" data-rs="'+s+'">Reset ALL of '+P[s].n.split(" ")[0]+'’s weeks</button>';
@@ -956,7 +978,7 @@ function showTeacher(){
  app.querySelectorAll("textarea[data-c]").forEach(function(t){t.oninput=function(){var b=app.querySelector('[data-sc="'+t.dataset.c+'"]');if(b)b.textContent="Save feedback"}});
  app.querySelectorAll("[data-dc]").forEach(function(b){b.onclick=function(){var k=b.dataset.dc,c=cm[k]||{},o={yt:c.yt||"",ev:c.ev||null,text:"",open:!!c.open,closed:!!c.closed,a:c.a||0,at:c.a?c.at||0:0};db.doc("cm/"+k).set(o).then(function(){cm[k]=o;showTeacher()})}});
  app.querySelectorAll("[data-tg]").forEach(function(b){b.onclick=function(){var k=b.dataset.tg,q=k.split("_"),c=cm[k]||{},was=isOpen(q[0],+q[1]),o={yt:c.yt||"",ev:c.ev||null,text:c.text||"",open:!was,closed:was,a:c.a||0,at:c.at||0};db.doc("cm/"+k).set(o).then(function(){cm[k]=o;showTeacher()})}});
- app.querySelectorAll("[data-rs]").forEach(function(b){b.onclick=function(){var s=b.dataset.rs;if(!confirm("Delete all progress, recordings and comments for "+P[s].n+"? This cannot be undone."))return;resetStudent(s).then(function(){delete prog[s];for(var n=1;n<=TD(s);n++)delete cm[s+"_"+n];showTeacher()}).catch(function(){alert("Could not reset. Please publish the new security rules in Firebase first.")})}});
+ app.querySelectorAll("[data-rs]").forEach(function(b){b.onclick=function(){var s=b.dataset.rs;if(!confirm("Delete all progress, recordings and comments for "+P[s].n+"? This cannot be undone."))return;var ph=phoOf(s);resetStudent(s).then(function(){delete prog[s];if(ph)prog[s]={days:{},photo:ph};for(var n=1;n<=TD(s);n++)delete cm[s+"_"+n];showTeacher()}).catch(function(){alert("Could not reset. Please publish the new security rules in Firebase first.")})}});
 }
 
 /* ===== Firebase settings ===== */
@@ -966,24 +988,327 @@ var cfg={apiKey:"AIzaSyAEcYdH_J4ZyhIRin8oOy3xd6IarIrXLd8",authDomain:"speak-up-c
 var DOM="@english.app",auth=null,fsd=null,unsubs=[];
 function mapPath(p){return p.replace(/^prog\//,"progress/").replace(/^cm\//,"comments/")}
 function initDb(){db={doc:function(p){var r=fsd.doc(mapPath(p));return{get:function(){return r.get().then(function(sn){return{data:function(){return sn.data()}}})},set:function(d){return r.set(d)},del:function(){return r.delete()}}}}}
-function begin(){if(started)return;started=true;if(isT)showTeacher();else{showHome(who);checkNotes()}}
-function resetStudent(s){var ps=[db.doc("prog/"+s).del()];for(var n=1;n<=TD(s);n++){ps.push(db.doc("cm/"+s+"_"+n).del());["","b","c","a","v0","v1","v2","v3","v4","v5","v6","v7","V","f0","f1","f2"].forEach(function(sf){ps.push(db.doc("rec/"+s+"_"+n+sf).del());for(var i=0;i<(sf==="V"&&n>18?62:16);i++)ps.push(db.doc("rec/"+s+"_"+n+sf+"p"+i).del())})}return Promise.all(ps)}
+function begin(){if(started)return;started=true;if(isT)showTeacher();else showHome(who)}
+function resetStudent(s){var ph=phoOf(s),ps=[db.doc("prog/"+s).del()];for(var n=1;n<=TD(s);n++){ps.push(db.doc("cm/"+s+"_"+n).del());["","b","c","a","v0","v1","v2","v3","v4","v5","v6","v7","V","f0","f1","f2"].forEach(function(sf){ps.push(db.doc("rec/"+s+"_"+n+sf).del());for(var i=0;i<(sf==="V"&&n>18?62:16);i++)ps.push(db.doc("rec/"+s+"_"+n+sf+"p"+i).del())})}return Promise.all(ps).then(function(){if(ph)return phoSave(s,ph)})}
 function resetWeek(s,w){var ps=[],a=(w-1)*6+1,z=w*6;
  for(var n=a;n<=z;n++){var k=s+"_"+n,c=cm[k]||{},o={yt:c.yt||"",ev:c.ev||null,text:"",open:false,closed:false,a:0,at:0};cm[k]=o;ps.push(db.doc("cm/"+k).set(o));
   ["","b","c","a","v0","v1","v2","v3","v4","v5","v6","v7","V","f0","f1","f2"].forEach(function(sf){ps.push(db.doc("rec/"+k+sf).del());for(var i=0;i<(sf==="V"&&n>18?62:16);i++)ps.push(db.doc("rec/"+k+sf+"p"+i).del())});
   if(prog[s]&&prog[s].days)delete prog[s].days[n]}
  if(prog[s])ps.push(db.doc("prog/"+s).set(prog[s]));
  return Promise.all(ps)}
-function checkNotes(){
- if(isT||!who||document.getElementById("pop"))return;var items=[];
- for(var n=1;n<=TD(who);n++){var k=who+"_"+n,c=cm[k],seen=0;try{seen=+localStorage.getItem("seen_"+k)||0}catch(e){}if(c&&(c.text||c.a)&&c.at>seen)items.push({k:k,n:n,c:c})}
- if(!items.length)return;var d=document.createElement("div");d.id="pop";d.className="pop";
- d.innerHTML='<div class="popbox"><h2>New comment from your teacher</h2>'+items.map(function(i){return '<div class="box"><b>Week '+Math.ceil(i.n/6)+', Day '+((i.n-1)%6+1)+': '+tt(P[who].d[i.n-1])+'</b>'+(i.c.text?'<br>'+esc(i.c.text):'')+(i.c.a?'<br><em>Voice comment: open this day to listen.</em>':'')+'</div>'}).join("")+'<button class="btn pri" id="popok">OK</button></div>';
- document.body.appendChild(d);
- document.getElementById("popok").onclick=function(){items.forEach(function(i){try{localStorage.setItem("seen_"+i.k,String(i.c.at))}catch(e){}});d.remove();if(view==="home")showHome(who)};
-}
+/* ===== Student profile photo (small square picture kept with the student's progress) ===== */
+function phoOf(s){var x=(prog[s]||{}).photo;return typeof x==="string"&&/^data:image\/jpeg;base64,[A-Za-z0-9+\/=]+$/.test(x)?x:""}
+function phoBig(s){var x=phoOf(s);return x?'<img class="pfp" src="'+x+'" alt="">':'<span class="pfp">'+esc(P[s].n.split(" ").map(function(w){return w.charAt(0)}).join("").slice(0,2))+'</span>'}
+function phoTiny(s){var x=phoOf(s);return x?'<img class="pft" src="'+x+'" alt="">':''}
+function phoHead(s){var has=!!phoOf(s),az=isAz(s);return '<div class="meh"><button type="button" class="pho" id="phb" aria-label="'+(has?'Change':'Add')+' my photo">'+phoBig(s)+'<span class="phc" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.6"/></svg></span></button><div><h1>'+esc(P[s].n)+'</h1><button type="button" class="btn" id="pht">'+(has?'Change photo':'Add my photo')+(az?' · '+(has?'غيّر الصورة':'ضع صورتك'):'')+'</button><input type="file" id="phf" accept="image/*" hidden><p class="hint" id="phi" style="margin:4px 0 0"></p></div></div>'}
+function phoWire(s){var f=document.getElementById("phf");if(!f)return;var go=function(){f.click()};
+ document.getElementById("pht").onclick=go;document.getElementById("phb").onclick=go;
+ f.onchange=function(){var x=f.files&&f.files[0];f.value="";if(!x)return;var u=URL.createObjectURL(x),m=new Image();m.onload=function(){URL.revokeObjectURL(u);phoEdit(s,m)};m.onerror=function(){URL.revokeObjectURL(u);var e=document.getElementById("phi");if(e)e.textContent="This file could not be opened. Please choose a JPG or PNG photo."};m.src=u}}
+function phoSave(s,data){return fsd.doc("progress/"+s).set({photo:data},{merge:true}).then(function(){prog[s]=prog[s]||{days:{}};prog[s].photo=data})}
+function phoEdit(s,m){nGone("pop");var d=document.createElement("div");d.id="pop";d.className="pop";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","My photo");
+ d.innerHTML='<div class="popbox"><h2 style="margin-top:0">My photo</h2><p class="hint" style="margin:0">Move the photo with your finger. Use the line to make it bigger.</p>'+(isAz(s)?'<p class="sla" dir="rtl" lang="ar" style="margin:4px 0 0">حرّك الصورة بإصبعك، ثم اضغط Save photo للحفظ.</p>':'')+'<canvas class="phv" id="phv" width="320" height="320"></canvas><label class="lb">Size<input class="phz" id="phz" type="range" min="1" max="4" step="0.01" value="1"></label><button class="btn pri" id="phs">Save photo</button>'+(phoOf(s)?'<button class="btn" id="phd">Remove my photo</button>':'')+'<button class="btn" id="phx">Cancel</button><p class="hint" id="phn" style="margin:6px 0 0"></p></div>';
+ document.body.appendChild(d);var $=function(i){return document.getElementById(i)},cv=$("phv"),N=320,W=m.naturalWidth,H=m.naturalHeight,b=N/Math.min(W,H),z=1,x=(N-W*b)/2,y=(N-H*b)/2,at=null;
+ function draw(c,n){var k=n/N,g=c.getContext("2d"),q=b*z;x=Math.min(0,Math.max(N-W*q,x));y=Math.min(0,Math.max(N-H*q,y));g.fillStyle="#fff";g.fillRect(0,0,n,n);g.imageSmoothingQuality="high";g.drawImage(m,x*k,y*k,W*q*k,H*q*k)}
+ draw(cv,N);
+ cv.onpointerdown=function(e){at=[e.clientX,e.clientY,e.pointerId];try{cv.setPointerCapture(e.pointerId)}catch(r){}};
+ cv.onpointermove=function(e){if(!at||e.pointerId!==at[2])return;var k=N/cv.getBoundingClientRect().width;x+=(e.clientX-at[0])*k;y+=(e.clientY-at[1])*k;at[0]=e.clientX;at[1]=e.clientY;draw(cv,N)};
+ cv.onpointerup=cv.onpointercancel=function(){at=null};
+ $("phz").oninput=function(){var o=z;z=+this.value;x=N/2-(N/2-x)*z/o;y=N/2-(N/2-y)*z/o;draw(cv,N)};
+ var send=function(data){$("phs").disabled=true;if($("phd"))$("phd").disabled=true;$("phn").textContent="Saving…";phoSave(s,data).then(function(){d.remove();if(view==="home"&&who===s)showHome(s)}).catch(function(e){if(!document.body.contains(d))return;$("phs").disabled=false;if($("phd"))$("phd").disabled=false;$("phn").textContent="The photo was not saved. Check your internet and try again. ("+((e&&e.code)||"error")+")"})};
+ $("phs").onclick=function(){var c=document.createElement("canvas");c.width=c.height=256;draw(c,256);send(c.toDataURL("image/jpeg",.82))};
+ if($("phd"))$("phd").onclick=function(){send("")};$("phx").onclick=function(){d.remove()}}
+
+/* ===== Slang phrase of the day: a new one every day at midnight, the same for every student =====
+   Order: phrase, meaning, Egyptian Arabic, example, example in Egyptian Arabic. Add new lines at the end. */
+var SLANG=[
+["What’s up?", "How are you? What is new?", "إيه الأخبار؟", "Hey Ali, what’s up?", "إزيك يا علي، إيه الأخبار؟"],
+["No worries", "It is okay. Do not think about it.", "ولا يهمك", "You are late, but no worries.", "إنت اتأخرت، بس ولا يهمك."],
+["My bad", "It was my mistake.", "غلطتي، حقك عليّ", "My bad, I forgot to call you.", "حقك عليّ، نسيت أكلمك."],
+["Piece of cake", "Very easy.", "سهلة جداً، زي شربة الميّة", "The exam was a piece of cake.", "الامتحان كان سهل زي شربة الميّة."],
+["Hang in there", "Be strong. Do not give up.", "اجمد، هانت", "Hang in there, the week is almost over.", "اجمد، الأسبوع قرّب يخلص."],
+["I’m broke", "I have no money now.", "أنا مفلّس", "I can’t go out, I’m broke.", "مش هقدر أخرج، أنا مفلّس."],
+["Hit the road", "Start a trip. Leave.", "يلا نتحرك", "It’s late, let’s hit the road.", "الوقت اتأخر، يلا نتحرك."],
+["I’m beat", "I am very tired.", "أنا هلكان", "I worked all day, I’m beat.", "اشتغلت طول اليوم، أنا هلكان."],
+["Chill out", "Relax. Be calm.", "هدّي أعصابك", "Chill out, we have time.", "هدّي أعصابك، معانا وقت."],
+["It’s on me", "I will pay for you.", "أنا اللي عازمك", "Put your money away, lunch is on me.", "شيل فلوسك، الغدا عليّ."],
+["Got it", "I understand.", "فهمت، تمام", "Got it, I’ll be there at five.", "تمام فهمت، هكون هناك الساعة خمسة."],
+["No way!", "I can’t believe it!", "مش معقول!", "No way! You won?", "مش معقول! إنت كسبت؟"],
+["Hold on", "Wait a moment.", "استنى ثانية", "Hold on, I’m coming.", "استنى ثانية، أنا جاي."],
+["Take it easy", "Relax. Do not work too hard.", "خد الأمور ببساطة", "You look tired, take it easy today.", "شكلك تعبان، ريّح نفسك النهارده."],
+["Hang out", "Spend time with friends.", "نقعد ونخرج سوا", "Let’s hang out on Friday.", "تعالى نخرج سوا يوم الجمعة."],
+["Under the weather", "A little sick.", "تعبان شوية", "I’m staying home, I feel under the weather.", "هقعد في البيت، حاسس إني تعبان شوية."],
+["Break a leg!", "Good luck!", "بالتوفيق!", "Your interview is today? Break a leg!", "مقابلتك النهارده؟ بالتوفيق!"],
+["Spill the beans", "Tell the secret.", "قول اللي عندك، افتن", "Come on, spill the beans!", "يلا، قول اللي عندك!"],
+["Cost an arm and a leg", "Very expensive.", "غالي نار", "This phone costs an arm and a leg.", "التليفون ده غالي نار."],
+["Once in a blue moon", "Almost never.", "كل فين وفين", "I eat fast food once in a blue moon.", "باكل أكل جاهز كل فين وفين."],
+["I’m all ears", "I am listening to you.", "كلّي آذان صاغية", "Tell me your story, I’m all ears.", "احكي لي، أنا سامعك كويس."],
+["Call it a day", "Stop working for today.", "كفاية كده النهارده", "We finished a lot, let’s call it a day.", "خلّصنا كتير، كفاية كده النهارده."],
+["Keep in touch", "Talk or write to me sometimes.", "خلّينا على اتصال", "Have a good trip and keep in touch!", "رحلة سعيدة وخلّينا على اتصال!"],
+["You nailed it", "You did it perfectly.", "عملتها صح، برافو عليك", "Your speech was great, you nailed it!", "كلمتك كانت حلوة، برافو عليك!"],
+["I’m in", "I want to join you.", "أنا معاكم", "Football tonight? I’m in!", "كورة الليلة؟ أنا معاكم!"],
+["I’m down", "Yes, I would like to do that.", "ماشي، أنا موافق", "Pizza? I’m down.", "بيتزا؟ ماشي يلا."],
+["For real?", "Is that true?", "بجد؟", "You got the job? For real?", "اتقبلت في الشغل؟ بجد؟"],
+["Same here", "Me too.", "وأنا كمان", "“I’m hungry.” “Same here.”", "“أنا جعان.” “وأنا كمان.”"],
+["Never mind", "Forget it. It is not important.", "خلاص، مش مهم", "Never mind, I found my keys.", "خلاص، لقيت مفاتيحي."],
+["Hit me up", "Call me or send me a message.", "كلّمني", "Hit me up when you’re free.", "كلّمني لما تفضى."],
+["A rip-off", "Something that costs too much.", "نصباية", "Fifty pounds for water? What a rip-off!", "ميّة بخمسين جنيه؟ دي نصباية!"],
+["Out of the blue", "Suddenly. Nobody expected it.", "فجأة، من غير مقدمات", "He called me out of the blue.", "كلّمني فجأة من غير مقدمات."],
+["Better late than never", "It is good to do it, even if late.", "أن تأتي متأخراً خير من ألا تأتي", "You’re here! Better late than never.", "وصلت أخيراً! متأخر أحسن من مفيش."],
+["Sleep on it", "Think about it until tomorrow.", "فكّر فيها لبكرة", "Don’t answer now, sleep on it.", "ماتردّش دلوقتي، فكّر فيها لبكرة."],
+["Give me a hand", "Help me.", "ساعدني، اديني إيدك", "Can you give me a hand with this box?", "ممكن تساعدني في الكرتونة دي؟"],
+["Get over it", "Stop being sad about it. Move on.", "عدّيها، انسى بقى", "It was one bad day, get over it.", "كان يوم وحش وخلاص، عدّيها."],
+["It’s up to you", "You decide.", "براحتك، إنت اللي تقرر", "Tea or coffee? It’s up to you.", "شاي ولا قهوة؟ براحتك."],
+["I’m swamped", "I have too much work.", "الشغل فوق دماغي", "I can’t talk now, I’m swamped.", "مش هقدر أتكلم، الشغل فوق دماغي."],
+["Cut it out", "Stop doing that.", "بطّل بقى", "Cut it out, I’m trying to study!", "بطّل بقى، بحاول أذاكر!"],
+["Bite your tongue", "Stop yourself from saying something.", "امسك لسانك", "He was angry, but he bit his tongue.", "كان متضايق، بس مسك لسانه."],
+["Pull yourself together", "Become calm again.", "اجمد كده وامسك نفسك", "Pull yourself together, it’s only a test.", "امسك نفسك، ده مجرد اختبار."],
+["You’re pulling my leg", "You are joking with me.", "إنت بتهزّر معايا", "A lion in the street? You’re pulling my leg!", "أسد في الشارع؟ إنت بتهزّر معايا!"],
+["Get cold feet", "Become afraid before doing something.", "يخاف ويرجع في كلامه", "He wanted to sing, but he got cold feet.", "كان عايز يغنّي، بس خاف ورجع في كلامه."],
+["In no time", "Very quickly.", "في ثواني", "I’ll fix it in no time.", "هصلّحها في ثواني."],
+["It’s a deal", "I agree.", "اتفقنا", "You cook and I clean? It’s a deal!", "إنت تطبخ وأنا أنضّف؟ اتفقنا!"],
+["Keep your chin up", "Stay positive in a hard time.", "خلّي معنوياتك عالية", "Keep your chin up, things will get better.", "خلّي معنوياتك عالية، الدنيا هتتحسّن."],
+["So far so good", "Everything is fine until now.", "لحد دلوقتي كله تمام", "“How is the new job?” “So far so good.”", "“الشغل الجديد عامل إيه؟” “لحد دلوقتي كله تمام.”"],
+["Long time no see", "I have not seen you for a long time.", "فينك من زمان؟", "Hi Sara! Long time no see!", "أهلاً يا سارة! فينك من زمان؟"],
+["Not my cup of tea", "I do not like it much.", "مش ذوقي", "Horror movies are not my cup of tea.", "أفلام الرعب مش ذوقي."],
+["On the same page", "We agree and understand each other.", "فاهمين بعض ومتفقين", "Let’s talk so we are on the same page.", "تعالى نتكلم عشان نبقى فاهمين بعض."],
+["Think twice", "Think well before you do it.", "فكّر كويس الأول", "Think twice before you buy it.", "فكّر كويس قبل ما تشتريه."],
+["Don’t sweat it", "Don’t worry about it.", "ماتشغلش بالك", "You broke a cup? Don’t sweat it.", "كسرت كوباية؟ ماتشغلش بالك."],
+["It slipped my mind", "I forgot.", "راح عن بالي", "Sorry, your birthday slipped my mind.", "معلش، عيد ميلادك راح عن بالي."],
+["Rain check", "Let’s do it another time.", "نخلّيها مرة تانية", "I’m busy tonight, can I take a rain check?", "مشغول الليلة، ممكن نخلّيها مرة تانية؟"],
+["I’m starving", "I am very hungry.", "أنا ميّت من الجوع", "Is lunch ready? I’m starving!", "الغدا جاهز؟ أنا ميّت من الجوع!"],
+["Grab a bite", "Eat something quickly.", "ناكل لقمة على السريع", "Let’s grab a bite before the movie.", "تعالى ناكل لقمة قبل الفيلم."],
+["Awesome!", "Very good!", "جامد جداً!", "You passed? Awesome!", "نجحت؟ جامد جداً!"],
+["Cool as a cucumber", "Very calm.", "أعصابه في تلاجة", "She was cool as a cucumber in the interview.", "كانت أعصابها في تلاجة في المقابلة."],
+["Kill two birds with one stone", "Do two things at one time.", "يضرب عصفورين بحجر", "I walk to work and kill two birds with one stone.", "بروح الشغل مشي وأضرب عصفورين بحجر."],
+["When pigs fly", "Never.", "في المشمش", "He will clean his room when pigs fly.", "هينضّف أوضته في المشمش."],
+["Speak of the devil", "The person we are talking about is here.", "جبنا سيرة القط جه ينط", "Speak of the devil! We were talking about you.", "جبنا سيرة القط جه ينط! كنا لسه بنتكلم عنك."],
+["Like father, like son", "The son is the same as his father.", "هذا الشبل من ذاك الأسد", "He loves cars too. Like father, like son.", "هو كمان بيحب العربيات. هذا الشبل من ذاك الأسد."],
+["Easy does it", "Do it slowly and carefully.", "بالراحة، واحدة واحدة", "Easy does it, this glass can break.", "بالراحة، الإزاز ده ممكن يتكسر."],
+["Get a move on", "Hurry up.", "شهّل شوية", "Get a move on, the bus is here!", "شهّل شوية، الأتوبيس وصل!"],
+["Give it a shot", "Try it.", "جرّبها", "I can’t cook, but I’ll give it a shot.", "مابعرفش أطبخ، بس هجرّب."],
+["You made my day", "You made me very happy today.", "فرّحتني وعملت يومي", "Thanks for your message, you made my day!", "شكراً على رسالتك، فرّحتني بجد!"],
+["I can’t stand it", "I hate it.", "مش طايقه", "This noise! I can’t stand it.", "إيه الدوشة دي! مش طايقها."],
+["Get on my nerves", "Make me angry.", "ينرفزني", "That sound gets on my nerves.", "الصوت ده بينرفزني."],
+["I’m fed up", "I am tired of this and unhappy.", "زهقت", "I’m fed up with the traffic.", "أنا زهقت من الزحمة."],
+["Pass out", "Faint, or sleep quickly from tiredness.", "يغمى عليه، أو ينام من التعب", "I was so tired, I passed out on the sofa.", "كنت تعبان جداً، نمت على الكنبة من غير ما أحس."],
+["Sleep like a log", "Sleep very well.", "نايم في سابع نومة", "Last night I slept like a log.", "امبارح نمت نوم عميق جداً."],
+["A night owl", "A person who stays awake late.", "بيحب السهر", "I’m a night owl, I study at midnight.", "أنا بحب السهر، بذاكر نص الليل."],
+["An early bird", "A person who wakes up early.", "بيصحى بدري", "My father is an early bird.", "بابا بيصحى بدري."],
+["A couch potato", "A lazy person who watches TV all day.", "كسلان وقاعد قدام التليفزيون", "Don’t be a couch potato, let’s walk!", "ماتبقاش كسلان، قوم نتمشّى!"],
+["Work like a charm", "Work very well.", "شغّال زي الفل", "I fixed the fridge and it works like a charm.", "صلّحت التلاجة وبقت شغّالة زي الفل."],
+["On the go", "Busy and always moving.", "رايح جاي طول الوقت", "I drink my coffee on the go.", "بشرب قهوتي وأنا ماشي."],
+["Just in case", "To be ready if something happens.", "احتياطي", "Take an umbrella, just in case.", "خد شمسية احتياطي."],
+["Long story short", "I will say it quickly.", "من الآخر", "Long story short, I got the job.", "من الآخر، اتقبلت في الشغل."],
+["At the end of the day", "The most important thing is…", "في الآخر", "At the end of the day, family comes first.", "في الآخر، العيلة أهم حاجة."],
+["That’s the spirit!", "You have a good attitude!", "أيوه كده!", "You’ll try again? That’s the spirit!", "هتحاول تاني؟ أيوه كده!"],
+["Way to go!", "Well done!", "عاش!", "You finished Week 4? Way to go!", "خلّصت الأسبوع الرابع؟ عاش!"],
+["Fingers crossed", "I hope it goes well.", "يا رب تظبط", "My result is tomorrow, fingers crossed!", "نتيجتي بكرة، يا رب تظبط!"],
+["Catch you later", "See you later.", "أشوفك بعدين", "I have to go, catch you later!", "لازم أمشي، أشوفك بعدين!"],
+["I’m off", "I am leaving now.", "أنا ماشي", "I’m off, see you tomorrow.", "أنا ماشي، أشوفك بكرة."],
+["Sounds good", "I agree. Good idea.", "تمام، حلو كده", "“Six o’clock?” “Sounds good.”", "“الساعة ستة؟” “تمام.”"],
+["You bet!", "Yes, of course!", "أكيد!", "“Can you help me?” “You bet!”", "“ممكن تساعدني؟” “أكيد!”"],
+["Big deal", "Something important.", "موضوع كبير", "It’s not a big deal, don’t worry.", "الموضوع مش كبير، ماتقلقش."],
+["Mess up", "Do something badly.", "لخبط الدنيا", "I messed up the first question.", "لخبطت في السؤال الأول."],
+["Figure it out", "Find the answer.", "نلاقي لها حل", "Don’t worry, we’ll figure it out.", "ماتقلقش، هنلاقي لها حل."],
+["It’s a no-brainer", "The choice is very easy.", "مش محتاجة تفكير", "It’s free! It’s a no-brainer.", "ده ببلاش! مش محتاجة تفكير."],
+["Go the extra mile", "Do more than people expect.", "يعمل أكتر من المطلوب", "Good workers go the extra mile.", "الشغّيل الشاطر بيعمل أكتر من المطلوب."],
+["Back to square one", "Start again from the beginning.", "رجعنا لنقطة الصفر", "It broke again, back to square one.", "اتعطّل تاني، رجعنا لنقطة الصفر."],
+["Learn the ropes", "Learn how to do a new job.", "يتعلم أصول الشغل", "I’m new here, I’m still learning the ropes.", "أنا جديد هنا، لسه بتعلم أصول الشغل."],
+["Cut corners", "Do a job badly to save time or money.", "يكروت الشغل", "A good technician never cuts corners.", "الفني الشاطر عمره ما يكروت الشغل."],
+["Right off the bat", "Immediately, from the start.", "من أول لحظة", "I liked him right off the bat.", "حبّيته من أول لحظة."],
+["Hit the books", "Study hard.", "نذاكر بجد", "The exam is near, time to hit the books.", "الامتحان قرّب، لازم نذاكر بجد."],
+["Butterflies in my stomach", "I feel nervous.", "قلبي بيدق من التوتر", "I had butterflies in my stomach before the trip.", "كنت متوتر جداً قبل السفر."],
+["Over the moon", "Very happy.", "طاير من الفرحة", "She is over the moon about her new baby.", "طايرة من الفرحة بالبيبي الجديد."],
+["Practice makes perfect", "You get better when you practise a lot.", "التكرار يعلّم الشطّار", "Speak every day, practice makes perfect.", "اتكلم كل يوم، التكرار يعلّم الشطّار."],
+["The sky is the limit", "You can do anything.", "مفيش حاجة تقدر توقفك", "Keep learning, the sky is the limit!", "كمّل تعليم، مفيش حاجة تقدر توقفك!"]];
+function slIdx(){var d=new Date();return Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(2027,0,1))/864e5)}
+function slAt(i){var n=SLANG.length;return SLANG[((i%n)+n)%n]}
+function slCard(s){var i=slIdx(),x=slAt(i),old="";for(var j=1;j<=6;j++){var o=slAt(i-j);old+='<div class="slo"><b>'+esc(o[0])+'</b><span dir="rtl" lang="ar">'+esc(o[2])+'</span></div>'}
+ return '<div class="slg" id="slg"><div class="slh"><span>Slang of the day</span><span class="hint" style="margin:0">'+new Date().toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"})+'</span></div><p class="slp">'+esc(x[0])+'</p><p class="slm">'+esc(x[1])+'</p><div class="sla" dir="rtl" lang="ar"><b>'+esc(x[2])+'</b></div><div class="slx"><div>'+esc(x[3])+'</div><div class="sla" dir="rtl" lang="ar">'+esc(x[4])+'</div></div><button type="button" class="btn pri" data-sl="0">Hear the phrase</button><button type="button" class="btn" data-sl="3">Hear the example</button>'+
+ '<details'+(slOpen?' open':'')+'><summary>Last 6 days</summary>'+old+'</details></div>'}
+var slOpen=false,slDay=slIdx();
+function slWire(){slDay=slIdx();var c=document.getElementById("slg");if(!c)return;c.querySelectorAll("[data-sl]").forEach(function(b){b.onclick=function(){stopSay();say(slAt(slDay)[+b.dataset.sl].replace(/[“”]/g,""),{rate:.75,vi:0})}});c.querySelector("details").ontoggle=function(){slOpen=this.open}}
+function slTick(){if(view==="home"&&who&&!vBusy&&slIdx()!==slDay&&!document.getElementById("pop")&&!document.getElementById("npan"))showHome(who)}
+setInterval(slTick,30000);document.addEventListener("visibilitychange",function(){if(!document.hidden)slTick()});
+
+/* ===== Instructor card ===== */
+var TEACHER="Mohammad Lithy",TINI="ML",tchSeen=0;
+function tchCard(s){var i=0,still=tchSeen++?' still':'',az=s&&isAz(s);
+ return '<button type="button" class="tch'+still+'" aria-label="Your instructor: '+TEACHER+'"><span class="tav" aria-hidden="true"><i></i><i></i><i></i><b>'+TINI+'</b></span><span class="tcx" aria-hidden="true"><span class="tcy">Your instructor'+(az?' · مدرّسك':'')+'</span><span class="tcn">'+TEACHER.split(" ").map(function(w){return '<span>'+w.split("").map(function(c){return '<span class="tcl" style="--i:'+(i++)+'">'+c+'</span>'}).join("")+'</span>'}).join(" ")+'</span><span class="tcu"></span><span class="tcd">Listens to your recordings and sends you comments</span></span></button>'}
+document.addEventListener("click",function(e){var t=e.target.closest&&e.target.closest(".tch");if(!t)return;t.classList.remove("still");var c=t.cloneNode(true);t.parentNode.replaceChild(c,t)});
+function tCom(ar,nw){return '<h2 id="tcom"><span class="tmi" aria-hidden="true">'+TINI+'</span><span>'+(ar?TEACHER+'’s English version':'Comment from '+TEACHER)+(nw?'<span class="ndot">NEW</span>':'')+'</span></h2>'}
+
+/* ===== Notifications for students =====
+   Comments, stars, evaluations, opened or closed days, changed lessons and new weeks are found automatically.
+   To announce anything else, add a line at the top of NEWS with a new id. */
+var NEWS=[{id:"v55",e:"💬",on:function(){return !isT&&cOk()},t:"New: chat",x:"Talk with your teacher in private, or with the whole class.",ar:"تحدّث مع مدرّسك على انفراد، أو مع كل زملائك."},
+ {id:"v53",e:"📷",t:"New: your photo and slang of the day",x:"Add your photo next to your name, and learn one new slang phrase every day.",ar:"ضع صورتك بجانب اسمك، وتعلّم كل يوم عبارة جديدة."},
+ {id:"v52",e:"🔔",t:"New: your notification bell",x:"A red number on the bell means there is something new for you. Tap it to see.",ar:"الرقم الأحمر على الجرس يعني أن هناك شيئاً جديداً لك. اضغط عليه."}];
+var nC=0,nLoaded=false,nTold=null,nT0=document.title;
+function isAz(s){var d=P[s]&&P[s].d[12];return !!(d&&d.az)}
+function nHash(t){t=String(t);var h=5381;for(var i=0;i<t.length;i++)h=((h*33)^t.charCodeAt(i))>>>0;return h.toString(36)}
+function nKey(s){return "jsN_"+(isT?"t_":"")+s}
+function nLoad(s){var S=null;try{S=JSON.parse(localStorage.getItem(nKey(s)))}catch(e){}if(!S||!S.k){S=nMem[s]||{t0:Date.now(),b:0,td:TD(s),k:{},h:{},news:[]}}return S}
+var nMem={};
+function nSave(s,S){nMem[s]=S;try{localStorage.setItem(nKey(s),JSON.stringify(S))}catch(e){}}
+function nPart(ev,stars){var o={};Object.keys(ev||{}).sort().forEach(function(q){if((q.indexOf("m_")===0)===stars&&ev[q]!=null)o[q]=ev[q]});return Object.keys(o).length?JSON.stringify(o):""}
+function nCur(c){return{t:c.text?nHash(c.text):"",a:c.a?1:0,at:c.at||0,m:nPart(c.ev,true),v:nPart(c.ev,false),o:c.open?1:0,c:c.closed?1:0}}
+function nLesson(s,n){return nHash(JSON.stringify(P[s].d[n-1]))}
+function nWhere(s,n){return 'Week '+Math.ceil(n/6)+', Day '+((n-1)%6+1)+': '+tt(P[s].d[n-1])}
+/* returns everything the student has not seen yet; quiet changes (a deleted comment) are stored without a message */
+function nItems(s){var S=nLoad(s),L=[],T=TD(s),ch={};
+ for(var n=1;n<=T;n++){var c=cm[s+"_"+n],e=S.k[n];
+  if(c){var u=nCur(c),had=!!e,p=e||{t:"",a:0,at:0,m:"",v:"",o:0,c:0},old=0;
+   if(!had){try{old=+localStorage.getItem("seen_"+s+"_"+n)||0}catch(x){}old=Math.max(old,S.t0-14*864e5)}
+   var fresh=had||u.at>old,nt=fresh&&u.t&&u.t!==p.t,ns=fresh&&u.m&&u.m!==p.m,nv=fresh&&u.a&&(!p.a||(u.at!==p.at&&u.t===p.t&&u.m===p.m)),q0=L.length;
+   if(nt||ns||nv)L.push({id:"f"+n+"_"+u.at,k:"fb",n:n,at:u.at,e:nv?"🎧":nt?"💬":"⭐",t:nt&&p.t&&!nv&&!ns?TEACHER+" changed his comment":[nt?"comment":"",nv?"voice comment":"",ns?"stars":""].filter(Boolean).join(" + ").replace(/^./,function(x){return x.toUpperCase()})+" from "+TEACHER,x:nt?c.text:"",w:nWhere(s,n),ar:nv?"تعليق صوتي جديد من مدرّسك":nt?"تعليق جديد من مدرّسك":"مدرّسك أعطاك نجوماً"});
+   if((had||S.b)&&u.v&&u.v!==p.v)L.push({id:"v"+n+u.v,k:"ev",n:n,e:"📊",t:"Week "+Math.ceil(n/6)+" evaluation "+(p.v?"updated":"is ready"),x:"See it in My progress.",ar:"تقييم الأسبوع جاهز"});
+   if((had||S.b)&&u.c&&!p.c)L.push({id:"c"+n,k:"oc",n:n,e:"🔒",t:"Day closed by your instructor",w:nWhere(s,n),ar:"أغلق مدرّسك هذا اليوم"});
+   else if((had||S.b)&&u.o&&!p.o)L.push({id:"o"+n,k:"oc",n:n,e:"🔓",t:"Day opened for you",w:nWhere(s,n),ar:"فتح لك مدرّسك هذا اليوم"});
+   if(L.length===q0&&(had||nLoaded))S.k[n]=u;else if(!had&&nLoaded&&!S.b)S.k[n]={t:"",a:0,at:0,m:"",v:u.v,o:u.o,c:u.c}}
+  else if(!e&&nLoaded&&!S.b)S.k[n]=nCur({});
+  if(n<=S.td){var h=nLesson(s,n);if(!S.h[n])S.h[n]=h;else if(S.h[n]!==h){var w=Math.ceil(n/6);(ch[w]=ch[w]||[]).push(n)}}}
+ for(var w in ch){var D=ch[w];if(D.length>2)L.push({id:"lw"+w,k:"ls",ns:D,n:D[0],e:"✏️",t:"Week "+w+" lessons updated",x:D.length+" days have changes.",ar:"تم تعديل دروس هذا الأسبوع"});else D.forEach(function(n){L.push({id:"l"+n,k:"ls",ns:[n],n:n,e:"✏️",t:"Lesson updated",w:nWhere(s,n),ar:"تم تعديل هذا الدرس"})})}
+ if(T>S.td)L.push({id:"wk"+T,k:"wk",w0:T/6,e:"🎁",t:"Week "+T/6+" is here",x:"New lessons are ready for you.",ar:"أسبوع جديد وصل!"});else if(T<S.td)S.td=T;
+ NEWS.forEach(function(x){if((!x.on||x.on())&&S.news.indexOf(x.id)<0)L.push({id:"n"+x.id,k:"nw",nid:x.id,e:x.e,t:x.t,x:x.x,ar:x.ar})});
+ if(nLoaded)S.b=1;nSave(s,S);
+ var O={fb:0,ev:1,oc:2,wk:3,ls:4,nw:5};return L.sort(function(a,b){return O[a.k]-O[b.k]||(b.at||0)-(a.at||0)})}
+function nRead(s,L){var S=nLoad(s);L.forEach(function(i){
+  if(i.k==="nw"){S.news.push(i.nid);return}
+  if(i.k==="wk"){for(var n=1;n<=TD(s);n++)if(n>S.td)S.h[n]=nLesson(s,n);S.td=TD(s);return}
+  if(i.k==="ls"){i.ns.forEach(function(n){S.h[n]=nLesson(s,n)});return}
+  var u=nCur(cm[s+"_"+i.n]||{}),p=S.k[i.n]=S.k[i.n]||{t:"",a:0,at:0,m:"",v:"",o:0,c:0};
+  if(i.k==="fb"){p.t=u.t;p.a=u.a;p.at=u.at;p.m=u.m}else if(i.k==="ev")p.v=u.v;else{p.o=u.o;p.c=u.c}});nSave(s,S)}
+function nOf(L,n){return L.filter(function(i){return i.k!=="ev"&&i.k!=="wk"&&(i.n===n||(i.ns&&i.ns.indexOf(n)>=0))})}
+function nOn(){return !!who&&(view==="home"||view==="day"||view==="act")}
+function nGone(id){var e=document.getElementById(id);if(e)e.remove()}
+function nUpdate(live){
+ if(!nOn()){nGone("nbell");nGone("npan");nGone("ntoast");nTold=null;cBtn();return}
+ var L=nItems(who),b=document.getElementById("nbell"),c=L.length;
+ if(!b){b=document.createElement("button");b.id="nbell";b.type="button";b.onclick=function(){nPanel()};document.body.appendChild(b)}
+ b.className="nbell"+(c?" on":"");b.setAttribute("aria-label",c?c+" new notification"+(c>1?"s":""):"Notifications");
+ var txt=c?(c>9?"9+":String(c)):"";if(b.dataset.c!==txt||!b.firstChild){b.dataset.c=txt;b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9"/><path d="M10 20.5a2.2 2.2 0 0 0 4 0"/></svg>'+(txt?'<span class="nct">'+txt+'</span>':'')}
+ nC=c;cBtn();
+ if(!nTold||nTold.s!==who)nTold={s:who,i:{}};var nw=L.filter(function(i){return !nTold.i[i.id]});nw.forEach(function(i){nTold.i[i.id]=1});
+ if(live&&nw.length&&!document.getElementById("npan"))nToast(nw[0]);
+ if(live&&document.getElementById("npan"))nPanel()}
+function nToast(i){nGone("ntoast");var d=document.createElement("button");d.type="button";d.id="ntoast";d.className="ntoast";d.setAttribute("role","status");
+ d.innerHTML='<em style="font-style:normal;font-size:1.6rem">'+i.e+'</em><span><b>'+esc(i.t)+'</b>'+(i.w?esc(i.w):'Tap to see')+'</span>';d.onclick=function(){d.remove();nPanel()};document.body.appendChild(d);setTimeout(function(){d.remove()},8000)}
+function nRow(i,j,un,az){return '<button type="button" class="nit'+(un?' un':'')+'" data-'+(un?'ni':'no')+'="'+j+'"><em aria-hidden="true">'+i.e+'</em><span><b>'+esc(i.t)+'</b>'+(az&&i.ar&&un?'<span class="nar" dir="rtl" lang="ar">'+esc(i.ar)+'</span>':'')+(i.x?'<q>'+esc(i.x.length>170?i.x.slice(0,170)+"…":i.x)+'</q>':'')+'<small>'+(i.w?esc(i.w):'')+(i.at?(i.w?' · ':'')+new Date(i.at).toLocaleDateString("en-GB",{day:"numeric",month:"short"}):'')+'</small></span></button>'}
+function nPanel(){nGone("npan");nGone("ntoast");if(!nOn())return;var s=who,L=nItems(s),az=isAz(s),un={},E=[];L.forEach(function(i){if(i.k==="fb")un[i.n]=1});
+ for(var n=1;n<=TD(s);n++){var c=cm[s+"_"+n];if(c&&!un[n]&&(c.text||c.a||hasM(c.ev)))E.push({k:"fb",n:n,at:c.at||0,e:c.a?"🎧":c.text?"💬":"⭐",t:c.text||c.a?"Comment":"Stars",x:c.text||"",w:nWhere(s,n)})}
+ E.sort(function(a,b){return b.at-a.at});E=E.slice(0,6);
+ var d=document.createElement("div");d.id="npan";d.className="npan";d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label","Notifications");
+ d.innerHTML='<div class="npb"><div class="nph"><h2>What’s new</h2><button type="button" class="btn" id="npx">Close</button></div>'+(L.length?L.map(function(i,j){return nRow(i,j,1,az)}).join("")+'<button type="button" class="btn pri" id="npa" style="margin-top:12px">Mark all as read</button>':'<p class="sub" style="margin:14px 0">Nothing new right now. You have seen everything ✓</p>')+(E.length?'<h3>Earlier comments</h3>'+E.map(function(i,j){return nRow(i,j,0,az)}).join(""):'')+'</div>';
+ document.body.appendChild(d);var shut=function(){d.remove();if(view==="home"&&!vBusy)showHome(s);else nUpdate()};
+ d.onclick=function(e){if(e.target===d)shut()};d.onkeydown=function(e){if(e.key==="Escape")shut()};
+ var x=document.getElementById("npx");x.onclick=shut;x.focus();
+ if(L.length)document.getElementById("npa").onclick=function(){nRead(s,L);shut()};
+ d.querySelectorAll(".nit").forEach(function(b){b.onclick=function(){nGo(s,b.dataset.ni!=null?L[+b.dataset.ni]:E[+b.dataset.no],b.dataset.ni!=null,d)}})}
+function nGo(s,i,un,d){
+ if(i.k==="nw"){nRead(s,[i]);nPanel();return}
+ if(view!=="home"){if(vBusy&&!confirm("Leave this page? A recording that is not saved will be lost."))return;var bk=document.getElementById("bk");if(bk)bk.click();if(view!=="home")return}
+ d.remove();
+ if(i.k==="ev"||i.k==="wk"||(i.ns&&i.ns.length>1)){if(un)nRead(s,[i]);if(i.k!=="ev")sOpen[s+"|"+(i.w0||Math.ceil(i.n/6))]=true;showHome(s);var t=i.k==="ev"?app.querySelector(".pc"):app.querySelector('.wkd[data-w="'+(i.w0||Math.ceil(i.n/6))+'"]');if(t)t.scrollIntoView({block:"start"});return}
+ if(!isOpen(s,i.n)){if(un)nRead(s,[i]);sOpen[s+"|"+Math.ceil(i.n/6)]=true;showHome(s);var q=app.querySelector('.card[data-n="'+i.n+'"]');if(q)q.scrollIntoView({block:"center"});if(i.k==="fb")nText(s,i.n);return}
+ showDay(s,i.n);var g=i.k==="fb"&&document.getElementById("tcom");if(g)g.scrollIntoView({block:"start"});else window.scrollTo(0,0)}
+/* a closed or locked day cannot be opened, so show its feedback here */
+function nText(s,n){var c=cm[s+"_"+n]||{};nGone("pop");var d=document.createElement("div");d.id="pop";d.className="pop";
+ d.innerHTML='<div class="popbox">'+tCom()+'<p class="hint">'+esc(nWhere(s,n))+'</p>'+(c.text?'<div class="box">'+esc(c.text)+'</div>':'')+metView(s,n)+(c.a?'<div class="box"><button class="btn pri" id="npv">Play my teacher’s voice comment</button><audio id="npva" controls hidden></audio></div>':'')+'<button class="btn" id="popok">Close</button></div>';document.body.appendChild(d);
+ document.getElementById("popok").onclick=function(){d.remove()};var v=document.getElementById("npv"),a=document.getElementById("npva");
+ if(v)v.onclick=function(){db.doc("rec/"+s+"_"+n+"c").get().then(function(sn){return loadAudio(s,n,sn.data()||{},"c")}).then(function(u){if(!u)throw 0;a.src=u;a.hidden=false;a.play()}).catch(function(){v.textContent="Could not load the voice comment"})}}
+function nBanner(L,s){var c=L.length;return c?'<button type="button" class="nban" id="nban"><em aria-hidden="true">🔔</em><span><b>'+c+' new thing'+(c>1?'s':'')+' for you</b>'+esc(L[0].t)+(isAz(s)?'<span class="nar" dir="rtl" lang="ar">عندك جديد، اضغط هنا</span>':'')+'</span><u>See</u></button>':''}
+function showDay(s,n){var L=nOf(nItems(s),n).filter(function(i){return !(i.ns&&i.ns.length>1)||i.ns.indexOf(n)>=0}),f=L.some(function(i){return i.k==="fb"});nFresh=f;openDay(s,n);nFresh=false;
+ L=L.map(function(i){return i.k==="ls"?{k:"ls",ns:[n]}:i});nRead(s,L);nUpdate()}
+var nFresh=false;
+/* ===== Chat: a private room for each student with the teacher (room name = student), and one class room ===== */
+var cMe=null,cR={},cRun=0,cTold=false,cRec=null,cAu=null,cPlay=null,cDraft={};
+function cName(u){return u==="teacher"?TEACHER:P[u]?P[u].n:u}
+function cTitle(r){return r==="class"?"Class chat":cMe==="teacher"?cName(r):TEACHER}
+function cRooms(){return cMe==="teacher"?["class"].concat(Object.keys(P)):cMe?[cMe,"class"]:[]}
+function cOk(){return cRooms().some(function(r){return cR[r]&&cR[r].ok})}
+function cDenied(){return cRooms().some(function(r){return cR[r]&&cR[r].no})}
+function cLast(r){try{return +localStorage.getItem("jsC_"+cMe+"_"+r)||0}catch(e){return (cR[r]||{}).seen||0}}
+function cNew(r){var x=cR[r],l=cLast(r);return x?x.m.filter(function(m){return m.u!==cMe&&m.at>l}).length:0}
+function cUn(){return cRooms().reduce(function(a,r){return a+cNew(r)},0)}
+function cCol(r,k){return fsd.collection("chat/"+r+"/"+k)}
+function cStop(){cRun++;cMe=null;cR={};cDraft={};cMicOff();cHush();nGone("cpn");nGone("cbell")}
+function cStart(u){cMe=u;cListen()}
+function cListen(){var my=++cRun;cRooms().forEach(function(r){var x=cR[r]={m:[],ok:false,no:false,first:true};
+ unsubs.push(cCol(r,"msgs").orderBy("at","desc").limit(60).onSnapshot({includeMetadataChanges:true},function(q){if(my!==cRun)return;
+  var old={},was=x.ok;x.m.forEach(function(m){old[m.id]=1});
+  x.m=q.docs.map(function(d){var v=d.data({serverTimestamps:"estimate"})||{},a=v.at;return{id:d.id,u:String(v.u||""),t:String(v.t||""),a:+v.a||0,at:a&&a.toMillis?a.toMillis():+a||Date.now(),p:!!(d.metadata&&d.metadata.hasPendingWrites)}}).reverse();
+  x.ok=true;x.no=false;var fresh=x.first?[]:x.m.filter(function(m){return !old[m.id]&&m.u!==cMe&&m.at>cLast(r)});x.first=false;
+  cRefresh(r,!was);if(fresh.length&&cNew(r))cToast(r,fresh[fresh.length-1])},
+ function(e){if(my!==cRun)return;x.no=true;x.ok=false;cRefresh(r,true)}))})}
+function cOpen(){var e=document.getElementById("cpn");return e?e.dataset.r:null}
+function cSeen(r){var x=cR[r];if(!x||!x.m.length)return;var l=x.m.reduce(function(a,m){return m.p?a:Math.max(a,m.at)},0);x.seen=l;if(l>cLast(r))try{localStorage.setItem("jsC_"+cMe+"_"+r,String(l))}catch(e){}}
+function cRefresh(r,all){var o=cOpen();if(o===r&&!document.hidden){cSeen(r);cMsgs(r)}else if(o==="")cPanel("");cBtn();if(all&&started&&view==="home")render();else cHomeFill();if(all&&nOn())nUpdate()}
+document.addEventListener("visibilitychange",function(){var o=cOpen();if(!document.hidden&&o){cSeen(o);cMsgs(o);cBtn();cHomeFill()}});
+var CIC='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5h16v11.5H11l-5 4v-4H4z"/><path d="M8 9h8M8 12h5"/></svg>';
+function cBtn(){var show=cMe&&started&&(isT?view==="teacher"&&(cOk()||cDenied()):nOn()&&cOk()),b=document.getElementById("cbell");if(!show){if(b)b.remove();nTitle();return}
+ if(!b){b=document.createElement("button");b.type="button";b.id="cbell";b.onclick=function(){cPanel("")};document.body.appendChild(b)}
+ var c=cUn();b.className="nbell cbell"+(isT?" t":"")+(c||(isT&&!cOk())?" on":"");b.setAttribute("aria-label",c?"Chat, "+c+" new message"+(c>1?"s":""):"Chat");b.innerHTML=CIC+(c?'<span class="nct">'+(c>9?"9+":c)+'</span>':isT&&!cOk()?'<span class="nct">!</span>':'');nTitle()}
+function nTitle(){var c=(nOn()?nC:0)+(cMe?cUn():0);document.title=(c?"("+c+") ":"")+nT0}
+function cAv(u){if(u==="class")return '<span class="cav cls" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="9" cy="8.5" r="3.2"/><path d="M3 19c0-3.4 2.6-5.4 6-5.4s6 2 6 5.4"/><path d="M15.5 5.6a3.2 3.2 0 0 1 0 5.8M17.5 14c2.2.7 3.5 2.4 3.5 5"/></svg></span>';
+ if(u==="teacher")return '<span class="cav tea" aria-hidden="true">'+TINI+'</span>';return '<span class="cav" aria-hidden="true">'+(phoTiny(u)||esc(cName(u).split(" ").map(function(w){return w.charAt(0)}).join("").slice(0,2)))+'</span>'}
+function cRow(r){var x=cR[r]||{m:[]},m=x.m[x.m.length-1],n=cNew(r),s=m?(m.u===cMe?"You: ":r==="class"?cName(m.u).split(" ")[0]+": ":"")+(m.a?"🎙️ Voice message":m.t):r==="class"?"Talk with your teacher and colleagues":cMe==="teacher"?"No messages yet":"Send a message to your teacher";
+ if(r==="class"&&!m&&cMe==="teacher")s="Talk with all your students";
+ return '<button type="button" class="cr" data-cr="'+r+'">'+cAv(r==="class"?"class":cMe==="teacher"?r:"teacher")+'<span><b>'+esc(cTitle(r))+'</b><small dir="auto">'+esc(s)+'</small></span>'+(n?'<span class="ndot">'+n+' new</span>':'')+'</button>'}
+function cWireRows(e){e.querySelectorAll("[data-cr]").forEach(function(b){b.onclick=function(){cPanel(b.dataset.cr)}})}
+function cHome(s){return !isT&&cOk()?'<div class="chc" id="chc"></div>':''}
+function cHomeFill(){var e=document.getElementById("chc");if(!e||!cMe)return;e.innerHTML='<b>Chat'+(isAz(cMe)?' · الدردشة':'')+'</b>'+cRooms().map(cRow).join("");cWireRows(e)}
+function cToast(r,m){if(cOpen()===r)return;nGone("ntoast");var d=document.createElement("button");d.type="button";d.id="ntoast";d.className="ntoast";d.setAttribute("role","status");
+ d.innerHTML=cAv(P[m.u]||m.u==="teacher"?m.u:"class")+'<span style="min-width:0"><b>'+esc(cName(m.u))+(r==="class"?' · Class chat':'')+'</b><span dir="auto">'+(m.a?"🎙️ Voice message":esc(m.t.length>80?m.t.slice(0,80)+"…":m.t))+'</span></span>';d.onclick=function(){d.remove();cPanel(r)};document.body.appendChild(d);setTimeout(function(){d.remove()},8000)}
+function cShut(){cKeep();cMicOff();cHush();nGone("cpn");cBtn();cHomeFill()}
+function cKeep(){var o=cOpen(),t=document.getElementById("ctx");if(o&&t)cDraft[o]=t.value}
+function cFit(){var e=document.getElementById("cpn"),v=window.visualViewport;if(e&&v){e.style.height=v.height+"px";e.style.top=v.offsetTop+"px"}}
+if(window.visualViewport){visualViewport.addEventListener("resize",cFit);visualViewport.addEventListener("scroll",cFit)}
+function cPanel(r){cKeep();cMicOff();cHush();nGone("ntoast");nGone("cpn");if(!cMe)return;var d=document.createElement("div");d.id="cpn";d.className="cpn";d.dataset.r=r;d.setAttribute("role","dialog");d.setAttribute("aria-modal","true");d.setAttribute("aria-label",r?cTitle(r):"Chat");
+ var az=isAz(cMe);
+ if(!r){d.innerHTML='<div class="cpx"><div class="cph"><div><h2>Chat</h2></div><button type="button" class="btn" id="cxx">Close</button></div><div class="cms">'+(isT&&!cOk()?cSetup():cRooms().map(cRow).join(""))+'</div></div>'}
+ else d.innerHTML='<div class="cpx"><div class="cph"><button type="button" class="btn" id="cbk" aria-label="Back to all chats">←</button>'+cAv(r==="class"?"class":cMe==="teacher"?r:"teacher")+'<div><h2>'+esc(cTitle(r))+'</h2><small>'+(r==="class"?(isT?"All your students can read this":"Everyone in the class can read this"+(az?" · الكل يقرأ هنا":"")):"Private: only "+(isT?"you and "+esc(cName(r).split(" ")[0]):"you and your teacher")+(az?" · خاص بينك وبين مدرّسك":""))+'</small></div><button type="button" class="btn" id="cxx">Close</button></div><div class="cms" id="cms" aria-live="polite"></div><p class="cno" id="cno"></p><div class="cin" id="cin2"></div></div>';
+ document.body.appendChild(d);cFit();d.onclick=function(e){if(e.target===d)cShut()};d.onkeydown=function(e){if(e.key==="Escape")cShut()};
+ var $=function(i){return document.getElementById(i)};$("cxx").onclick=cShut;
+ if(!r){cWireRows(d);if($("crc"))cSetupWire();$("cxx").focus();return}
+ $("cbk").onclick=function(){cPanel("")};cBar(r);cSeen(r);cMsgs(r,true);cBtn();cHomeFill();$("cbk").focus()}
+function cNote(t){var e=document.getElementById("cno");if(e)e.textContent=t}
+function cBar(r){var e=document.getElementById("cin2"),az=isAz(cMe);if(!e)return;e.innerHTML='<button type="button" class="btn" id="cmi" aria-label="Record a voice message">🎙️'+(az?' سجّل':'')+'</button><textarea id="ctx" rows="1" maxlength="1000" dir="auto" aria-label="Message" placeholder="'+(az?'اكتب رسالة':'Write a message')+'"></textarea><button type="button" class="btn pri" id="cse">Send</button>';
+ var t=document.getElementById("ctx"),fit=function(){t.style.height="auto";t.style.height=Math.min(120,t.scrollHeight+4)+"px"};t.value=cDraft[r]||"";fit();t.oninput=fit;
+ var send=function(){var v=t.value.trim();if(!v)return;t.value="";cDraft[r]="";fit();cNote("");cCol(r,"msgs").add({u:cMe,t:v,at:firebase.firestore.FieldValue.serverTimestamp()}).catch(function(e){cDraft[r]=v;var n=document.getElementById("ctx");if(cOpen()===r&&n&&!n.value)n.value=v;cNote("Your message was not sent. Please try again. ("+((e&&e.code)||"error")+")")});t.focus()};
+ document.getElementById("cse").onclick=send;t.onkeydown=function(e){if(e.key==="Enter"&&!e.shiftKey&&!e.isComposing&&matchMedia("(pointer:fine)").matches){e.preventDefault();send()}};
+ document.getElementById("cmi").onclick=function(){cMic(r)}}
+function cMicOff(){if(cRec){var x=cRec;cRec=null;clearInterval(x.k);x.drop=true;try{if(x.mr&&x.mr.state!=="inactive")x.mr.stop()}catch(e){}if(x.st)x.st.getTracks().forEach(function(t){t.stop()})}}
+function cMic(r){cKeep();cHush();stopSay();cMicOff();var x=cRec={};cNote("Opening the microphone…");
+ var no=function(e){if(cRec===x)cRec=null;cNote(e&&(e.name==="NotAllowedError"||e.name==="SecurityError")?"The browser blocked the microphone. Allow it in the browser settings.":"The microphone did not start.")};
+ if(!navigator.mediaDevices||!window.MediaRecorder){no();return}
+ navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true,autoGainControl:true}}).then(function(st){if(cRec!==x){st.getTracks().forEach(function(t){t.stop()});return}
+  x.st=st;var ch=[],s=0,mr;try{mr=new MediaRecorder(st,{audioBitsPerSecond:48000})}catch(e){mr=new MediaRecorder(st)}x.mr=mr;mr.ondataavailable=function(e){ch.push(e.data)};
+  mr.onstop=function(){clearInterval(x.k);st.getTracks().forEach(function(t){t.stop()});if(x.drop)return;cRec=null;cBar(r);cVoice(r,new Blob(ch,{type:mr.mimeType||"audio/webm"}),Math.max(1,s))};
+  cNote("");var e=document.getElementById("cin2");e.innerHTML='<button type="button" class="btn" id="cca">Cancel</button><button type="button" class="btn rec" id="cst">Send voice · 0 s</button>';
+  document.getElementById("cca").onclick=function(){cMicOff();cBar(r)};document.getElementById("cst").onclick=function(){if(s<1){return}mr.stop()};mr.start();x.k=setInterval(function(){s++;var b=document.getElementById("cst");if(b)b.textContent="Send voice · "+s+" s";if(s>=55)mr.stop()},1000)}).catch(no)}
+function cB64(u){var t="";for(var j=0;j<u.length;j+=8192)t+=String.fromCharCode.apply(null,u.subarray(j,j+8192));return btoa(t)}
+function cVoice(r,bl,s){var me=cMe;cNote("Sending your voice message…");bl.arrayBuffer().then(function(ab){return decodeAB(ab.slice(0)).then(compress).then(function(b){return b.hq&&b.hq.length<=700000?b.hq:b},function(){return rawPack(new Uint8Array(ab),bl.type)})}).then(function(b){if(b.length>740000)throw{code:"too long"};
+  var id=cCol(r,"msgs").doc().id,at=firebase.firestore.FieldValue.serverTimestamp();return cCol(r,"aud").doc(id).set({u:me,b:cB64(b),at:at}).then(function(){return cCol(r,"msgs").doc(id).set({u:me,t:"",a:s,at:at})})}).then(function(){if(cOpen()===r)cNote("")}).catch(function(e){if(cOpen()===r)cNote("Your voice message was not sent. Please record it again. ("+((e&&e.code)||"error")+")")})}
+function cHush(){if(cAu){try{cAu.pause()}catch(e){}cAu=null}cPlay=null}
+function cListenTo(r,id){if(cPlay===id){cHush();cMsgs(r);return}cHush();stopSay();cPlay=id;cMsgs(r);var a=cAu=new Audio(),end=function(){if(cPlay===id){cHush();if(cOpen()===r)cMsgs(r)}};
+ cCol(r,"aud").doc(id).get().then(function(d){if(cPlay!==id)return;var s=atob((d.data()||{}).b||"");if(!s)throw 0;var u=new Uint8Array(s.length);for(var i=0;i<s.length;i++)u[i]=s.charCodeAt(i);a.src=URL.createObjectURL(wav(u));a.onended=end;return a.play()}).catch(function(){if(cPlay!==id)return;end();cNote("This voice message could not be played.")})}
+function cDel(r,id){var m=cR[r].m.filter(function(x){return x.id===id})[0];if(!m||!confirm("Delete this message for everyone?"))return;if(cPlay===id)cHush();var p=m.a?cCol(r,"aud").doc(id).delete():Promise.resolve();p.then(function(){return cCol(r,"msgs").doc(id).delete()}).catch(function(){cNote("The message was not deleted.")})}
+function cMsgs(r,force){var e=document.getElementById("cms");if(!e||cOpen()!==r)return;var low=force||e.scrollHeight-e.scrollTop-e.clientHeight<90,day="",pu="",h="",M=(cR[r]||{m:[]}).m;
+ M.forEach(function(m){var d=new Date(m.at),k=d.toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long"});if(k!==day){h+='<span class="cdy">'+k+'</span>';day=k;pu=""}
+  h+='<div class="cmb'+(m.u===cMe?' me':'')+(m.u==="teacher"?' tea':'')+'">'+(r==="class"&&m.u!==cMe&&m.u!==pu?'<b>'+esc(cName(m.u))+(m.u==="teacher"?' · Instructor':'')+'</b>':'')+(m.a?'<button type="button" class="cvo" data-cv="'+esc(m.id)+'"><i>'+(cPlay===m.id?'❚❚':'▶')+'</i>Voice message · '+m.a+' s</button>':'<p dir="auto">'+esc(m.t)+'</p>')+'<small>'+(m.u===cMe||cMe==="teacher"?'<button type="button" data-cd="'+esc(m.id)+'">Delete</button>':'')+'<span>'+(m.p?'Sending…':d.toLocaleTimeString("en-GB",{hour:"2-digit",minute:"2-digit"}))+'</span></small></div>';pu=m.u});
+ e.innerHTML=h||'<p class="sub" style="margin:auto;text-align:center">No messages yet.<br>Say hello in English!</p>';
+ e.querySelectorAll("[data-cv]").forEach(function(b){b.onclick=function(){cListenTo(r,b.dataset.cv)}});e.querySelectorAll("[data-cd]").forEach(function(b){b.onclick=function(){cDel(r,b.dataset.cd)}});
+ if(low||(M.length&&M[M.length-1].p))e.scrollTop=e.scrollHeight}
+/* the teacher sees this until the chat rules are published in Firebase */
+function cRules(){var t=(auth.currentUser&&auth.currentUser.email)||"teacher"+DOM,L=Object.keys(P).map(function(s){return "'"+s+DOM+"'"}).concat("'"+t+"'");
+ return ["    // Just Speak chat","    match /chat/{room}/{kind}/{id} {","      function em() { return request.auth.token.email; }","      function member() { return request.auth != null && em() in ["+L.join(", ")+"]; }","      function teacher() { return em() == '"+t+"'; }","      function inRoom() { return member() && (room == 'class' || teacher() || em() == room + '"+DOM+"'); }","      function mine(u) { return (u == 'teacher' && teacher()) || u + '"+DOM+"' == em(); }","      allow read: if inRoom();","      allow create: if inRoom() && kind in ['msgs', 'aud'] && mine(request.resource.data.u) && request.resource.data.at == request.time;","      allow delete: if inRoom() && (teacher() || mine(resource.data.u));","    }"].join("\n")}
+function cSetup(){return '<div class="box"><h2 style="margin-top:0">One step to turn on the chat</h2><p>Your students cannot see the chat yet. Firebase must allow it first.</p><ol style="padding-left:20px"><li>Tap <b>Copy the rules</b>.</li><li>Open console.firebase.google.com, your project, then <b>Firestore Database</b>, then <b>Rules</b>.</li><li>Find the line that starts with <b>match /databases/</b>. Paste under that line. Do not delete anything.</li><li>Press <b>Publish</b>, wait one minute, then come back and tap <b>Check again</b>.</li></ol><textarea class="crl" id="crt" readonly>'+esc(cRules())+'</textarea><button type="button" class="btn pri" id="crc">Copy the rules</button><button type="button" class="btn" id="crk">Check again</button></div>'}
+function cSetupWire(){var b=document.getElementById("crc"),t=document.getElementById("crt");b.onclick=function(){var ok=function(){b.textContent="Copied ✓"},old=function(){t.focus();t.select();try{document.execCommand("copy")?ok():0}catch(e){}};if(navigator.clipboard)navigator.clipboard.writeText(t.value).then(ok,old);else old()};
+ document.getElementById("crk").onclick=function(){this.textContent="Checking…";cListen()}}
+
 function loginView(msg){
- view="login";app.innerHTML=logo()+'<h1>Daily English Practice</h1><p class="sub">Log in with the username and password your teacher gave you.</p><div class="box"><label>Username<br><input id="un" autocomplete="username" autocapitalize="none"></label><br><br><label>Password<br><input id="pw" type="password" autocomplete="current-password"></label><p class="hint" id="inf">'+(msg||"")+'</p><button class="btn pri" id="li">Log in</button></div>';
+ view="login";nUpdate();app.innerHTML=logo()+tchCard()+'<h1>Daily English Practice</h1><p class="sub">Log in with the username and password your teacher gave you.</p><div class="box"><label>Username<br><input id="un" autocomplete="username" autocapitalize="none"></label><br><br><label>Password<br><input id="pw" type="password" autocomplete="current-password"></label><p class="hint" id="inf">'+(msg||"")+'</p><button class="btn pri" id="li">Log in</button></div>';
  var go=function(){var u=document.getElementById("un").value.trim().toLowerCase(),em=u.indexOf("@")>0?u:u+DOM;note("Logging in…");auth.signInWithEmailAndPassword(em,document.getElementById("pw").value).catch(function(e){var c=(e&&e.code)||"unknown";note(/invalid-credential|wrong-password|user-not-found|invalid-email/.test(c)?"Wrong username or password. Check spelling and capital letters. ("+c+")":"Login problem: "+c)})};
  document.getElementById("li").onclick=go;document.getElementById("pw").onkeydown=function(e){if(e.key==="Enter")go()};
 }
@@ -997,7 +1322,8 @@ function mergeProg(u,data){if(!data){delete prog[u];return}var cur=prog[u];if(!c
  for(var k in cd)if(!(k in nd)&&(u+"_"+k)!==actKey)delete cd[k]}
 function startData(u){
  var need=isT?2:2+TD(u),got=0;
- function once(fn){var d=false;return function(x){fn(x);if(!d){d=true;if(++got>=need)begin()}else{render();if(started)checkNotes()}}}
+ nLoaded=false;var wait=need;
+ function once(fn){var d=false,f=false;return function(x){fn(x);if(!f&&!(x.metadata&&x.metadata.fromCache)){f=true;if(--wait<=0)nLoaded=true}if(!d){d=true;if(++got>=need)begin()}else render();if(started)nUpdate(true)}}
  var err=function(){if(!started)begin()};
  if(isT){
   unsubs.push(fsd.collection("progress").onSnapshot(once(function(q){var seen={};q.docs.forEach(function(d){seen[d.id]=1;mergeProg(d.id,d.data())});for(var k in prog)if(!seen[k])delete prog[k]}),err));
@@ -1006,13 +1332,14 @@ function startData(u){
   unsubs.push(fsd.doc("progress/"+u).onSnapshot(once(function(sn){if(sn.metadata&&sn.metadata.hasPendingWrites&&prog[u])return;if(sn.exists)mergeProg(u,sn.data());else if(!actKey)delete prog[u]}),err));
   for(var n=0;n<=TD(u);n++)(function(k){unsubs.push(fsd.doc("comments/"+k).onSnapshot(once(function(sn){if(sn.exists)cm[k]=sn.data();else delete cm[k]}),err))})(u+"_"+n);
  }
+ cStart(isT?"teacher":u);
  setTimeout(begin,6000);
 }
 (function(){
  if(typeof firebase==="undefined"||cfg.apiKey.indexOf("PASTE")===0){app.innerHTML='<h1>Setup needed</h1><p class="sub">Open this file in a text editor and paste your Firebase settings near the top of the script, then upload it again.</p>';return}
  firebase.initializeApp(cfg);auth=firebase.auth();fsd=firebase.firestore();initDb();
  auth.onAuthStateChanged(function(user){
-  unsubs.forEach(function(f){f()});unsubs=[];started=false;prog={};cm={};
+  unsubs.forEach(function(f){f()});unsubs=[];cStop();started=false;prog={};cm={};
   if(!user){loginView();return}
   var u=(user.email||"").split("@")[0];
   if(u==="teacher"){isT=true;who=null}else if(P[u]){isT=false;who=u}else{auth.signOut();return}
